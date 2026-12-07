@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name="robots" content="noindex, nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>CASAT Furniture</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -492,7 +492,7 @@ footer .blurb{color:var(--grey-600);max-width:34ch;margin-top:16px}
   <div>
    <h2 style="font-size:28px;font-weight:700;margin-bottom:8px">Send us a message</h2>
    <p style="color:var(--grey-600);margin-bottom:26px">For pricing on specific products, use the <a href="#quote" data-go="quote" style="color:var(--red)">quote request form</a> instead.</p>
-   <form class="form" id="contactForm" novalidate>
+   <form class="form" id="contactForm" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate><input type="hidden" name="form-name" value="contact"><p hidden><label>Leave this empty: <input name="bot-field"></label></p>
     <div class="row">
      <div class="field"><label for="c_name">Name <i>*</i></label><input id="c_name" name="name" autocomplete="name" required><span class="msg">Enter your name.</span></div>
      <div class="field"><label for="c_email">Email <i>*</i></label><input id="c_email" name="email" type="email" autocomplete="email" required><span class="msg">Enter a valid email address.</span></div>
@@ -511,7 +511,7 @@ footer .blurb{color:var(--grey-600);max-width:34ch;margin-top:16px}
  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home" data-go="home">Home</a> / <a href="#shop" data-go="shop">Shop</a> / Request a quote</div><h1>Request a quote</h1><p class="lead">Tell us what you need and we'll prepare pricing for your project. Fields marked <span style="color:var(--red)">*</span> are required.</p></div></div>
  <section><div class="wrap quote-layout">
   <div>
-   <form class="form" id="quoteForm" novalidate>
+   <form class="form" id="quoteForm" name="quote" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate><input type="hidden" name="form-name" value="quote"><p hidden><label>Leave this empty: <input name="bot-field"></label></p>
     <div class="field"><label for="q_product">Product <i>*</i></label><select id="q_product" name="product" required></select><span class="hint">Chosen from the shop. You can change it here.</span><span class="msg">Choose a product, or select "General enquiry".</span></div>
     <div class="row">
      <div class="field"><label for="q_name">Name <i>*</i></label><input id="q_name" name="name" autocomplete="name" required><span class="msg">Enter your name.</span></div>
@@ -681,15 +681,33 @@ function validate(form){
   f.classList.toggle('err',bad);if(bad){ok=false;first=first||el}});
  if(first)first.focus();return ok}
 function summary(pairs,title,note){return `<span class="eyebrow">Request summary</span><h2>${title}</h2><dl>${pairs.filter(p=>p[1]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p class="notice">${note}</p>`}
-$('quoteForm').addEventListener('submit',e=>{
- e.preventDefault();if(!validate(e.target))return;
+async function send(form,data){
+ const body=new URLSearchParams({'form-name':form.getAttribute('name'),'bot-field':form.querySelector('[name="bot-field"]').value,...data}).toString();
+ const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body});
+ if(!r.ok)throw new Error('HTTP '+r.status)}
+function mailto(subject,pairs){return 'mailto:'+CONFIG.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(pairs.filter(p=>p[1]).map(([k,v])=>k+': '+v).join('\n'))}
+function busy(form,on){const b=form.querySelector('button[type=submit]');if(!b)return;b.disabled=on;if(on){b.dataset.label=b.textContent;b.textContent='Sending…'}else if(b.dataset.label)b.textContent=b.dataset.label}
+function failNote(form,subject,pairs){let n=form.querySelector('.send-err');if(!n){n=document.createElement('p');n.className='notice send-err';form.querySelector('.submit').after(n)}
+ n.innerHTML='Sorry, your message could not be sent right now. Please try again, <a href="'+esc(mailto(subject,pairs))+'" style="color:inherit;font-weight:600">email it to us instead</a>, or call '+esc(CONFIG.phones[0])+'.'}
+$('quoteForm').addEventListener('submit',async e=>{
+ e.preventDefault();const f=e.target;if(!validate(f))return;
  const v=$('q_product').value,prod=v==='general'?'General enquiry':I[+v].name.trim();
- $('quoteDone').innerHTML=summary([['Product',prod],['Name',$('q_name').value],['Email',$('q_email').value],['Quantity',$('q_qty').value],['Type of project',$('q_type').value],['Custom information',$('q_custom').value]],'Thank you, '+esc($('q_name').value.trim().split(' ')[0])+'.','Preview only: this form is not connected yet. It will send requests to your inbox once the site is published on your hosting.')+`<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#shop" data-go="shop">Continue browsing</a><button class="btn ghost" type="button" id="newQuote">Request another quote</button></div>`;
- e.target.hidden=true;$('quoteDone').hidden=false;window.scrollTo({top:0})});
-$('contactForm').addEventListener('submit',e=>{
- e.preventDefault();if(!validate(e.target))return;
- $('contactDone').innerHTML=summary([['Name',$('c_name').value],['Email',$('c_email').value],['Phone',$('c_phone').value],['Message',$('c_msg').value]],'Thanks for getting in touch.','Preview only: this form is not connected yet. It will send messages to your inbox once the site is published on your hosting.');
- e.target.hidden=true;$('contactDone').hidden=false});
+ const pairs=[['Product',prod],['Name',$('q_name').value.trim()],['Email',$('q_email').value.trim()],['Quantity',$('q_qty').value],['Type of project',$('q_type').value],['Custom information',$('q_custom').value.trim()]];
+ busy(f,true);
+ try{await send(f,{product:prod,name:pairs[1][1],email:pairs[2][1],quantity:pairs[3][1],project_type:pairs[4][1],custom_information:pairs[5][1]})}
+ catch(_){busy(f,false);failNote(f,'Quote request: '+prod,pairs);return}
+ busy(f,false);const n=f.querySelector('.send-err');if(n)n.remove();
+ $('quoteDone').innerHTML=summary(pairs,'Thank you, '+esc(pairs[1][1].split(' ')[0])+'.','Your request has been sent. Our sales team will reply to '+esc(pairs[2][1])+'.')+`<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#shop" data-go="shop">Continue browsing</a><button class="btn ghost" type="button" id="newQuote">Request another quote</button></div>`;
+ f.hidden=true;$('quoteDone').hidden=false;window.scrollTo({top:0})});
+$('contactForm').addEventListener('submit',async e=>{
+ e.preventDefault();const f=e.target;if(!validate(f))return;
+ const pairs=[['Name',$('c_name').value.trim()],['Email',$('c_email').value.trim()],['Phone',$('c_phone').value.trim()],['Message',$('c_msg').value.trim()]];
+ busy(f,true);
+ try{await send(f,{name:pairs[0][1],email:pairs[1][1],phone:pairs[2][1],message:pairs[3][1]})}
+ catch(_){busy(f,false);failNote(f,'Website enquiry from '+pairs[0][1],pairs);return}
+ busy(f,false);const n=f.querySelector('.send-err');if(n)n.remove();
+ $('contactDone').innerHTML=summary(pairs,'Thanks for getting in touch.','Your message has been sent. We\'ll get back to you at '+esc(pairs[1][1])+'.')+`<div><button class="btn ghost" type="button" id="newContact">Send another message</button></div>`;
+ f.hidden=true;$('contactDone').hidden=false});
 document.addEventListener('input',e=>{const f=e.target.closest('.field.err');if(f)f.classList.remove('err')});
 
 /* ---------- routing ---------- */
@@ -697,7 +715,6 @@ const VIEWS=['home','shop','about','contact','quote'];
 function go(v,{scroll=true}={}){
  if(!VIEWS.includes(v))v='home';st.view=v;
  document.querySelectorAll('.view').forEach(el=>el.hidden=el.dataset.view!==v);
- document.querySelectorAll('nav.primary a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.go===v)||a.dataset.go===v&&a.setAttribute('aria-current','page'));
  document.querySelectorAll('nav.primary a').forEach(a=>{if(a.dataset.go===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  $('nav').classList.remove('open');$('menuBtn').setAttribute('aria-expanded','false');
  if(v==='shop')renderShop();
@@ -722,9 +739,10 @@ document.addEventListener('click',e=>{
  const ch=t.closest('.chip');if(ch){const {t:ty,v}=ch.dataset;if(ty==='cat')st.cats.delete(v);if(ty==='mat')st.mats.delete(v);if(ty==='opts')st.opts=false;if(ty==='stock')st.stock=false;if(ty==='q'){st.q='';$('q').value=''}st.shown=PAGE;renderShop();return}
  if(t.closest('[data-clear]')){st.cats.clear();st.mats.clear();st.opts=st.stock=false;st.q='';$('q').value='';st.shown=PAGE;renderShop();return}
  const cp=t.closest('[data-copy]');if(cp){const txt=cp.dataset.copy;const done=()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy',1500)};try{navigator.clipboard.writeText(txt).then(done,()=>{const r=document.createRange();r.selectNodeContents(cp.previousElementSibling);getSelection().removeAllRanges();getSelection().addRange(r)})}catch(_){}return}
+ if(t.id==='newContact'){$('contactForm').reset();$('contactForm').hidden=false;$('contactDone').hidden=true;return}
  if(t.id==='newQuote'){$('quoteForm').reset();st.quoteItem=null;$('quoteForm').hidden=false;$('quoteDone').hidden=true;renderSelected();window.scrollTo({top:0});return}
  if(t===$('dlg'))$('dlg').close()});
-document.addEventListener('keydown',e=>{if($('dlg').open&&st.dItem!=null&&I[st.dItem].img.length>1&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){showPhoto(st.dPhoto+(e.key==='ArrowRight'?1:-1));return}if(e.key==='Enter'&&e.target.matches('h3[data-open]'))openItem(+e.target.dataset.open)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('filters').classList.contains('open')){$('filters').classList.remove('open');return}if($('dlg').open&&st.dItem!=null&&I[st.dItem].img.length>1&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){showPhoto(st.dPhoto+(e.key==='ArrowRight'?1:-1));return}if(e.key==='Enter'&&e.target.matches('h3[data-open]'))openItem(+e.target.dataset.open)});
 document.addEventListener('change',e=>{
  const t=e.target;
  if(t.id==='q_product'){renderSelected();return}
