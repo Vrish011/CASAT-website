@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_01",
+  "desc": "A versatile L-shaped metal office desk offering an expansive work surface, integrated drawer storage, and a convenient pull-out keyboard tray. Its durable construction and space-efficient corner design make it ideal for offices, schools, administrative areas, and professional workspaces .",
+  "cats": [
+    "desks",
+    "workstation"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/f09d51cda8044c1ba2a83bd21f12cfba.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7c3f72bd",
+  "order": 190,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "gynecology bed",
+  "desc": "Gynecological Examination Bed – A specialized medical bed featuring an adjustable padded backrest, leg supports, integrated storage drawers, pull-out step, and stainless-steel collection tray . Designed for gynecology clinics, hospitals, maternity centers, and women’s healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/7367438acd1b40559dffb9ff03529d02.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "595bfe56",
+  "order": 116,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

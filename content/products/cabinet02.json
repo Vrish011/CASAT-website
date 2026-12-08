@@ -1,0 +1,23 @@
+{
+  "name": "cabinet02",
+  "desc": "This 3-drawer lateral filing cabinet provides spacious, organized storage for documents, folders, and important records. Its durable steel construction and clean, professional design make it ideal for offices, schools, institutions, and commercial workspaces .",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6a27e50709b348ae82c08493719160d9.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "aaf73afb",
+  "order": 61,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

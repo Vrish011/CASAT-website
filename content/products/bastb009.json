@@ -1,0 +1,28 @@
+{
+  "name": "BASTB009",
+  "desc": "Designed for lasting comfort and strength, this stylish bar stool combines a robust steel frame with soft upholstered seating. A sleek, contemporary addition that enhances any bar or counter area.",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/13b39d6fc03742f0ba6dfb8202b8ed7f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ae62d8c8",
+  "order": 13,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

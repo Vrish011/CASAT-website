@@ -1,0 +1,25 @@
+{
+  "name": "Barset007",
+  "desc": "Enhance your space with this sleek 2-seater bar set, featuring a durable steel frame, premium cushioned stools, and a modern round tabletop. Designed for lasting comfort and style, it's perfect for kitchens, cafés, apartments, and entertainment areas.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/3c47b8e385434fe48eeec4f2881d9aa0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f34b52c4",
+  "order": 10,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

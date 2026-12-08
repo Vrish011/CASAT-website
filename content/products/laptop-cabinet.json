@@ -1,0 +1,23 @@
+{
+  "name": "laptop cabinet",
+  "desc": "Secure and organize your space with this heavy-duty multi-drawer steel storage cabinet , featuring individually lockable compartments for added security. Its durable, space-saving design is ideal for offices, schools, healthcare facilities, workshops, and commercial spaces .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a09416f9e6814edcb972c8cd0e001824.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "3472d790",
+  "order": 41,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "sch_chair05",
+  "desc": "This comfortable padded student chair with writing tablet combines cushioned seating with a spacious built-in work surface for writing, studying, or using a laptop. Its sturdy metal frame and convenient lower storage shelf make it ideal for classrooms, lecture halls, and training facilities .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/10046fb2a12043149a522075145778c6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5c4f94d2",
+  "order": 99,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

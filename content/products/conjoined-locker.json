@@ -1,0 +1,23 @@
+{
+  "name": "conjoined locker",
+  "desc": "This durable double-door steel uniform locker provides secure, organized storage for clothing, uniforms, and personal belongings. Each spacious compartment features an upper storage shelf and hanging rail , making it ideal for workplaces, schools, factories, changing rooms, and staff facilities.",
+  "cats": [
+    "lockers"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/91c7ff930804471ca20c4a9c7ca6a0cd.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "cb36ace9",
+  "order": 84,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "conftable_05",
+  "desc": "Large Modular Conference Table – A spacious boat-shaped meeting table featuring a rich wood-grain finish, modular surface design, and sturdy reinforced supports. Ideal for boardrooms, corporate offices, conference rooms, training centers, and large professional meeting spaces .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/220495658a054b06b7d80923f392b887.webp",
+    "/img/1d597103e7ec428aa07cad0b20b6ac23.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "cdf9106f",
+  "order": 154,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

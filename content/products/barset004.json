@@ -1,0 +1,25 @@
+{
+  "name": "Barset004",
+  "desc": "Featuring a premium wood-grain finish and a sturdy steel base, this bar set delivers exceptional durability with contemporary appeal. A stylish centerpiece designed for comfort, quality, and lasting performanc",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/964f041581874e7c84f625be39818978.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e22fc36a",
+  "order": 6,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

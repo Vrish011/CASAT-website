@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe07",
+  "desc": "Maximize space with this durable steel wardrobe cabinet , featuring smooth sliding doors, a spacious hanging compartment, and convenient overhead storage. Its sturdy, space-saving design makes it ideal for bedrooms, dormitories, staff housing, and institutional facilities .",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a6ee43f1b8b74e47803f7eead6b03cb1.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "637b1d8f",
+  "order": 44,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

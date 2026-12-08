@@ -1,0 +1,28 @@
+{
+  "name": "BASTB015",
+  "desc": "Upgrade your space with our stylish and durable bar stool, featuring a sturdy steel frame and a comfortably cushioned seat for lasting support. Perfect for bars, cafés, restaurants, or home kitchens, it combines modern design with everyday comfort.",
+  "cats": [
+    "restaurantbar-seating",
+    "stools",
+    "seating",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/4daba5b17bdc419a872fb708ae50627e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d2490464",
+  "order": 20,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

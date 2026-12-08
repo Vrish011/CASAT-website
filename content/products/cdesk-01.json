@@ -1,0 +1,24 @@
+{
+  "name": "cdesk_01",
+  "desc": "Computer Workstation Desk – A durable, space-efficient desk featuring a spacious wood-finish work surface and a convenient pull-out keyboard tray . Its sturdy steel frame and practical design make it ideal for offices, computer labs, schools, training rooms, and professional workspaces .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/8554b3a51cb4496597f7826a606df3ec.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b9689520",
+  "order": 143,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

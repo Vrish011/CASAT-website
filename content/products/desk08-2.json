@@ -1,0 +1,23 @@
+{
+  "name": "desk08",
+  "desc": "A modern mobile workstation featuring a spacious curved work surface with integrated privacy panels for added focus and separation. Its durable metal frame and caster wheels provide a practical, flexible solution for offices, schools, and collaborative workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/551711d055cf4b128eeb88dec99f2f98.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c526c481",
+  "order": 208,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

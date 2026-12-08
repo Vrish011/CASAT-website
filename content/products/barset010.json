@@ -1,0 +1,22 @@
+{
+  "name": "BARSET010",
+  "desc": "Bring timeless charm and functionality to your space with this stylish pub table set, designed for comfort, durability, and everyday use. Perfect for home bars, kitchens, cafés, or entertainment areas, it offers the ideal blend of elegance and practicality.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [],
+  "img": [
+    "/img/20b060e904df4ca1bceb9cc6527b053f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "91d9c60f",
+  "order": 24,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

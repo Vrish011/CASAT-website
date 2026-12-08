@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_08",
+  "desc": "A spacious L-shaped office workstation featuring a durable wood-finish surface and integrated multi-drawer storage for convenient organization. Its sturdy metal construction and generous workspace make it ideal for professional offices, administrative areas, and commercial environments .",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/b0c24fd266654fa78bb29a6ed36d6459.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e32a07ea",
+  "order": 222,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

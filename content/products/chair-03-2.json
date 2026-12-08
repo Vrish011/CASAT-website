@@ -1,0 +1,27 @@
+{
+  "name": "chair_03",
+  "desc": "Wood & Steel Multipurpose Chair – A durable seating solution featuring a sturdy black steel frame, supportive cross-back design, and a smooth wood-finish seat for lasting comfort and style. Ideal for offices, schools, cafeterias, dining areas, waiting rooms, and commercial spaces .",
+  "cats": [
+    "bedroom-furniture",
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/c0d8ca97d4e541a19dc2dda22a315b58.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "455928ac",
+  "order": 124,
+  "sectors": [
+    "Office",
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "sch_desk04",
+  "desc": "This durable all-metal student desk is available with either a flat or slanted flip-top work surface , offering built-in storage for books, supplies, and learning materials. Its sturdy steel construction and practical design make it an excellent choice for classrooms, schools, training rooms, and educational facilities .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/76f0516736a94a8ca70d3b3f993b5f3e.webp",
+    "/img/4aa3e2ae8e3743319d5aa47373da1212.webp"
+  ],
+  "opts": [
+    {
+      "name": "Tabletop Shape",
+      "choices": [
+        "Slanted",
+        "Flat"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "546caa68",
+  "order": 94,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

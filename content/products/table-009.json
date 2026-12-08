@@ -1,0 +1,23 @@
+{
+  "name": "table_009",
+  "desc": "A modern round table featuring a durable laminated top supported by a sturdy cross-panel base for enhanced stability. Its clean, versatile design makes it ideal for offices, meeting rooms, cafeterias, lounges, and collaborative spac",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Laminate"
+  ],
+  "img": [
+    "/img/5e1b55df05d64aeb8d0ebac5363c3594.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1067719b",
+  "order": 237,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

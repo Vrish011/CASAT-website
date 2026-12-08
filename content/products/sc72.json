@@ -1,0 +1,38 @@
+{
+  "name": "SC72",
+  "desc": "Secure Storage Meets Practical Organization — This durable steel storage cabinet features multiple adjustable shelves and a secure locking door, making it ideal for organizing files, supplies, equipment, and everyday essentials. Its sturdy construction and clean professional design make it a reliable storage solution for offices, schools, workshops, and commercial spaces.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/26ff8dc374474788b86fc9c27b46e598.webp",
+    "/img/f985eb245c374bd3ba44efd0c6c011b9.webp",
+    "/img/b8e2fdd27c794d86ba66cc4d27403f95.webp",
+    "/img/856fb232f06a43d184973ccf64ddb98a.webp"
+  ],
+  "opts": [
+    {
+      "name": "Shelf Count",
+      "choices": [
+        "5 tier",
+        "10 tier",
+        "3 tier"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "1285d1e6",
+  "order": 28,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false
+  ]
+}

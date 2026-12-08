@@ -1,0 +1,23 @@
+{
+  "name": "vent dors",
+  "desc": "Heavy-duty louvered metal doors designed to provide secure access while allowing continuous airflow and ventilation. Built with durable steel construction and reinforced frames, making them ideal for industrial, utility, and equipment areas.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/7bcc837b6dda4123bc5a84db03389389.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "97869812",
+  "order": 175,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

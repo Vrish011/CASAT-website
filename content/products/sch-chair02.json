@@ -1,0 +1,26 @@
+{
+  "name": "sch_chair02",
+  "desc": "This durable all-metal student chair with writing tablet combines seating, workspace, and convenient under-seat storage in one compact design. Its sturdy steel construction makes it ideal for classrooms, lecture halls, training rooms, and educational facilities .",
+  "cats": [
+    "school-furniture",
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a48a4f5af22e48a9938c4e76a6361219.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "af76aeb3",
+  "order": 96,
+  "sectors": [
+    "Office",
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

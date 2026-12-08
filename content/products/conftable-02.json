@@ -1,0 +1,24 @@
+{
+  "name": "conftable_02",
+  "desc": "Modular Conference & Boardroom Table – A spacious, professional table featuring a rich wood-grain surface, reinforced steel frame, and multiple support legs for enhanced stability. Its extended design is ideal for boardrooms, conference rooms, meeting spaces, training centers, and collaborative work environments .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/05d0ccfa979c41369287f55b8366f482.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ee42d5f0",
+  "order": 151,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

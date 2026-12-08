@@ -1,0 +1,23 @@
+{
+  "name": "mobile_table001",
+  "desc": "A versatile mobile storage trolley featuring a spacious work surface, lockable double-door cabinet, and adjustable interior shelving for organized storage. Its durable construction and caster wheels make it ideal for offices, workshops, healthcare facilities, laboratories, and commercial environments .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/67f9eeef2d034c3095f7cf7455747d8d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "166af713",
+  "order": 234,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

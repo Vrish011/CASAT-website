@@ -1,0 +1,26 @@
+{
+  "name": "sch_chair07",
+  "desc": "Comfortable padded classroom chair featuring a cushioned seat and supportive backrest with durable red upholstery. The sturdy black steel frame provides reliable everyday support, making it ideal for schools, training rooms, waiting areas, and multipurpose spaces.",
+  "cats": [
+    "school-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/b1f0cb95f119470a8d3531d38a183865.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "17a5c72d",
+  "order": 104,
+  "sectors": [
+    "School",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Hose Reel",
+  "desc": "A durable metal hose reel designed for convenient storage and organization of hoses in industrial and commercial environments. Its sturdy construction helps keep hoses neatly wound, easily accessible, and off the floor for a cleaner, safer workspace.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6d9a8aa4f4684ee1be03f6a4df9ad993.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "81d2ae28",
+  "order": 212,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

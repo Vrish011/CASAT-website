@@ -1,0 +1,27 @@
+{
+  "name": "Café Table",
+  "desc": "Combining contemporary design with lasting durability, this round/square café table features a sleek laminated surface and robust steel construction. An ideal choice for creating inviting dining and meeting spaces with a clean, modern look.",
+  "cats": [
+    "restaurantbar-tables",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate"
+  ],
+  "img": [
+    "/img/093b9fb78c8b4a8891580f1671ce94f4.webp",
+    "/img/cac575cd53314c0c954c54018f5e33bd.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5d7d97fd",
+  "order": 3,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false,
+    true
+  ]
+}

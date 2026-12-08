@@ -1,0 +1,22 @@
+{
+  "name": "BARSET011",
+  "desc": "Create the perfect gathering space with this durable picnic table set, combining a spacious tabletop and matching benches for comfort and style. Ideal for patios, restaurants, parks, schools, and outdoor dining areas, it's built to withstand everyday use while enhancing any setting.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [],
+  "img": [
+    "/img/4da0ec5ef87547be83520cb483030c65.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "317b1e5b",
+  "order": 25,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

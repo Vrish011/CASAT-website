@@ -1,0 +1,31 @@
+{
+  "name": "lockers",
+  "desc": "These durable steel storage lockers provide secure, organized storage for personal belongings, uniforms, equipment, and workplace essentials. Available in multiple compartment configurations, each locker features a space-saving vertical design, ventilated doors, and individual locking points—ideal for schools, offices, gyms, factories, healthcare facilities, and staff changing areas .",
+  "cats": [
+    "lockers"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/cfc99e23dc1048df875b273acdc7ef16.webp",
+    "/img/41feb4c41e204c0abcbcabc587a93bc1.webp",
+    "/img/878e3cb65acd45eea7a33fb69c5d1dda.webp",
+    "/img/c2a407c584d7414f92b950026cb52ff3.webp",
+    "/img/dea3e436e82f4c46a590da37ea355701.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4a9c71de",
+  "order": 79,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

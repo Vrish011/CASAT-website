@@ -1,0 +1,23 @@
+{
+  "name": "sch_desk01",
+  "desc": "This durable 2-seater all-metal desk provides a spacious shared work surface with a built-in lower shelf for convenient storage of books, supplies, and personal items. Its sturdy steel construction makes it an ideal, long-lasting solution for schools, classrooms, training rooms, and institutional environments .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/59189fdaa2684082809d963c98365054.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c4d08cbf",
+  "order": 91,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

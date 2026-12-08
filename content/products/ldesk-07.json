@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_07",
+  "desc": "A spacious L-shaped metal office desk featuring dual pedestal drawer storage and an expansive work surface for efficient organization and productivity. Its durable construction and practical corner design make it ideal for offices, schools, administrative areas, and professional workspaces .",
+  "cats": [
+    "desks",
+    "workstation"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0eaf8fa1606e45089a5481003a197761.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "09618122",
+  "order": 196,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

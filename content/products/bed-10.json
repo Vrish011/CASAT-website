@@ -1,0 +1,24 @@
+{
+  "name": "bed_10",
+  "desc": "Built for strength and long-lasting use, this heavy-duty metal single bed frame features a sturdy slatted base for reliable mattress support. Its clean, space-efficient design is ideal for bedrooms, dormitories, hostels, staff housing, and institutional facilities .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/1d5dc523ebd4440dbb2b604e6ef1830d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c87620dc",
+  "order": 165,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

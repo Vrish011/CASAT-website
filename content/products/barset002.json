@@ -1,0 +1,24 @@
+{
+  "name": "Barset002",
+  "desc": "Create the perfect gathering spot with this stylish bar set, featuring a sturdy steel construction and clean, modern design. Built for everyday comfort and durability, it's ideal for dining, drinks, and entertaining. Option 3:",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ad8464f23c8e436ab666674e8d9b00bc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4243aa3f",
+  "order": 7,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

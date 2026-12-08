@@ -1,0 +1,24 @@
+{
+  "name": "bed_01",
+  "desc": "Maximize your space with this durable metal trundle bed , featuring a convenient pull-out second bed and built-in storage for added functionality. Its sturdy, space-saving design is perfect for bedrooms, dormitories, guest rooms, and shared living spaces .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/00e745675f7d49fda4de416c7138a961.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "10234e75",
+  "order": 156,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

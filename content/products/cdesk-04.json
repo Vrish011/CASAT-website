@@ -1,0 +1,24 @@
+{
+  "name": "cdesk_04",
+  "desc": "Multi-Purpose Steel Workstation Desk – A practical, durable desk featuring a spacious wood-finish work surface and sturdy steel frame for dependable everyday use. Its clean, versatile design is ideal for offices, schools, computer labs, training rooms, and commercial workspaces .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/47f99285aa1f4396b6dc3237491e41d6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4ee985c6",
+  "order": 147,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

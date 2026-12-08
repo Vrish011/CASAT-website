@@ -1,0 +1,24 @@
+{
+  "name": "Foldable desk",
+  "desc": "A versatile office workstation featuring a durable wood-finish work surface and integrated mobile three-drawer storage. Its space-saving design provides a practical combination of workspace, organization, and everyday functionality for offices and professional environments.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/bd26a3cf2c1b4b0593df627ebb96d5f6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "50b403e4",
+  "order": 183,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

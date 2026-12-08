@@ -1,0 +1,23 @@
+{
+  "name": "Medical Utility Trolley",
+  "desc": "A durable medical utility trolley featuring a stainless-steel basin, convenient circular holder, and spacious lower shelf for essential supplies. Its sturdy frame and smooth-rolling caster wheels provide easy mobility, making it ideal for hospitals, clinics, and healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/362ee223cf0c41a99c402cf967d9b63a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ccec6577",
+  "order": 218,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

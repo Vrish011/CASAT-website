@@ -1,0 +1,26 @@
+{
+  "name": "computer storage",
+  "desc": "This durable steel computer storage unit provides secure, organized housing for computer equipment in schools, offices, laboratories, and industrial environments. Featuring a lockable cabinet, ventilation openings, and a glass viewing panel , it helps protect valuable equipment while allowing convenient monitoring and access.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/74205731b6034df2bc525fa483db27f8.webp",
+    "/img/12e71e7c81e74f10a52074584b7377d5.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9a653b66",
+  "order": 86,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "table_001",
+  "desc": "A durable T-brace metal table featuring a spacious work surface and reinforced frame for enhanced strength and stability. Its heavy-duty construction makes it ideal for workshops, laboratories, manufacturing facilities, and other industrial work environments .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/7505525423904a8694e1fcf4363440ec.webp",
+    "/img/8555f2006bc34853baf110f6c22da94a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ca45cbdb",
+  "order": 228,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

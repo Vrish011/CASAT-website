@@ -1,0 +1,23 @@
+{
+  "name": "gun locker",
+  "desc": "Heavy-duty gun and ammunition storage cabinet constructed from durable steel for secure, organized storage in controlled facilities. Its tall, space-efficient design and lockable door provide dependable protection while maintaining a clean, professional appearance.",
+  "cats": [
+    "lockers"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/f9ece14d7dd549d3b309f0a1487b39ec.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f3301202",
+  "order": 83,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

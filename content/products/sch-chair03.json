@@ -1,0 +1,28 @@
+{
+  "name": "sch_chair03",
+  "desc": "This comfortable upholstered student lecture chair features a built-in wood-finish writing tablet, padded armrests, and smooth-rolling casters for convenient mobility. Its durable steel frame and cushioned design make it ideal for lecture halls, classrooms, training rooms, and conference facilities .",
+  "cats": [
+    "school-furniture",
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/3b96517dda5949f6ab2fc20f0eb8114e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1398a7a9",
+  "order": 97,
+  "sectors": [
+    "Office",
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

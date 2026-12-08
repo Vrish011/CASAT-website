@@ -1,0 +1,29 @@
+{
+  "name": "Auditorium seating",
+  "desc": "Premium auditorium and theater seating designed for comfort, durability, and professional presentation in high-traffic environments. Featuring cushioned upholstery, sturdy support frames, integrated armrests, and select writing-table or cup-holder options, these seats are ideal for auditoriums, lecture halls, conference centers, and educational facilities.",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/4d49cd67264c421585a28b6472a775ef.webp",
+    "/img/a62e134a8bbe4e28a4c5f2d38755e06b.webp",
+    "/img/e7a3994e3a5847ccb8b47dfc8cce368d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "69cfb466",
+  "order": 107,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

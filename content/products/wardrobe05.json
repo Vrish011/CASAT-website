@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe05",
+  "desc": "Lockable Multi-Compartment Steel Storage Cabinet – Designed for secure and efficient organization, this durable steel cabinet features multiple individually lockable compartments for safely storing documents, personal items, and valuables. Ideal for offices, schools, workplaces, healthcare facilities, and staff storage areas .",
+  "cats": [
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/45b3e2aa3e6c4981a34b020dd61eb438.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7bef7d2e",
+  "order": 40,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

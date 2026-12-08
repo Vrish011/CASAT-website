@@ -1,0 +1,23 @@
+{
+  "name": "table_013",
+  "desc": "A durable metal folding table featuring a spacious work surface and sturdy folding legs for convenient setup and storage. Its versatile design makes it ideal for schools, cafeterias, offices, training rooms, and events .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/1bc6fc92e1a34602844b3c9783d86726.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1c419a21",
+  "order": 242,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

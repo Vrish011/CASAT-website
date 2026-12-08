@@ -1,0 +1,23 @@
+{
+  "name": "key cabinet",
+  "desc": "Durable metal key storage cabinets designed to securely organize and manage multiple sets of keys. Featuring multiple hooks, lockable doors, and high-capacity configurations, they are ideal for offices, facilities, schools, workshops, and commercial environments .",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/3d90f6ea69a2430299e6bdf6b260d83b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ede67efa",
+  "order": 178,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

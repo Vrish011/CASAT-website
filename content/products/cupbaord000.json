@@ -1,0 +1,32 @@
+{
+  "name": "cupbaord000",
+  "desc": "Maximize your storage with our heavy-duty steel storage cupboard , designed for durability, security, and everyday organization. Featuring spacious adjustable shelving and lockable double doors , it provides a reliable storage solution for files, documents, tools, equipment, and office supplies.",
+  "cats": [
+    "cupboards",
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/58ffe474256442b3a8d99d4eb7a8105c.webp"
+  ],
+  "opts": [
+    {
+      "name": "Base Selection",
+      "choices": [
+        "5 Adjustable shelves",
+        "10 Adjustable shelves"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "47932ebb",
+  "order": 26,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

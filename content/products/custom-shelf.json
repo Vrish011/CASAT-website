@@ -1,0 +1,26 @@
+{
+  "name": "custom shelf?",
+  "desc": "This versatile steel storage and display cabinet combines secure enclosed storage with a glass-front upper section for easy visibility of contents. Featuring multiple shelves and lockable compartments, it’s ideal for offices, schools, healthcare facilities, laboratories, and commercial environments .",
+  "cats": [
+    "shelves",
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/dd382e75fa2244cfbc09c24b8fba2534.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "91d3bc31",
+  "order": 87,
+  "sectors": [
+    "Storage",
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

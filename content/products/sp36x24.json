@@ -1,0 +1,23 @@
+{
+  "name": "SP36x24",
+  "desc": "A compact single-pedestal metal desk featuring three convenient storage drawers and a secure locking system for added organization and security. Its durable steel construction and space-efficient design make it ideal for offices, schools, institutions, and commercial workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2f9b55db122f4deda425fdbde5ee06d8.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9dc95d51",
+  "order": 186,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "chair_014",
+  "desc": "Decorative Visitor Seating Collection – A stylish range of single and double visitor chairs featuring comfortable padded seating, supportive armrests, and durable decorative metal frames with elegant gold-accent detailing. Ideal for offices, reception areas, waiting rooms, lounges, and professional spaces where comfort and presentation are equally important.",
+  "cats": [
+    "chairs"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/5072b4c9d8724cef83532a9bce4ecf5b.webp",
+    "/img/57e4aebdabe345129126cff1e143649b.webp"
+  ],
+  "opts": [
+    {
+      "name": "Seat Type",
+      "choices": [
+        "single",
+        "conjoined"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "23542e80",
+  "order": 138,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

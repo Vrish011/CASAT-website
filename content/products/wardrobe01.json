@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe01",
+  "desc": "Heavy-Duty Metal Storage Cabinet – Keep your workspace organized with this durable steel storage cabinet, featuring multiple spacious compartments for efficient sorting and easy access. Its secure double-door design makes it ideal for offices, schools, warehouses, workshops, and industrial storage.",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2ea9a01cff554ead882ca73dd41ed274.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ae552448",
+  "order": 33,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

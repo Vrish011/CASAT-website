@@ -1,0 +1,23 @@
+{
+  "name": "desk03",
+  "desc": "A durable single-pedestal metal desk designed with a spacious work surface and three integrated drawers for convenient, organized storage. Its sturdy steel construction and clean professional design provide a reliable workstation for offices, schools, institutions, and commercial environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/515336ab583048c89caa071bd620c1bc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "11fd2918",
+  "order": 199,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "chair_019",
+  "desc": "Versatile padded all-purpose chair featuring a comfortable cushioned seat and backrest supported by a durable steel frame. Its clean, practical design makes it ideal for schools, offices, waiting areas, training rooms, churches, and multipurpose facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/0c1232bf6653496f8fcba45dff74de2f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "88d3e87c",
+  "order": 142,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

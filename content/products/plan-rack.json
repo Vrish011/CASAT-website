@@ -1,0 +1,23 @@
+{
+  "name": "plan rack",
+  "desc": "This mobile plan rack provides organized, high-capacity storage for blueprints, drawings, plans, and other large-format documents. Its durable metal frame, multiple hanging rails, and smooth-rolling casters make it ideal for offices, engineering departments, architectural firms, and industrial workspaces .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/918da746ab8846c9b9f398d38f77cea5.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "609a6d42",
+  "order": 72,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

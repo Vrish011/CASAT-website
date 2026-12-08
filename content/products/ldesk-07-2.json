@@ -1,0 +1,22 @@
+{
+  "name": "Ldesk_07",
+  "desc": "A spacious L-shaped workstation designed to provide an expansive work surface with convenient integrated storage. Featuring multiple drawers, shelving compartments, and cabinet space, it offers an organized and practical solution for offices and professional workspaces .",
+  "cats": [
+    "workstation",
+    "desks"
+  ],
+  "mats": [],
+  "img": [
+    "/img/e58e53a1546e4192ad00753d1e57ad9f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c6901669",
+  "order": 205,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe04",
+  "desc": "Multi-Drawer Lockable Steel Storage Cabinet – Keep documents, valuables, and personal belongings securely organized with this durable steel cabinet featuring multiple individually lockable compartments. Its space-efficient design is ideal for offices, schools, healthcare facilities, workshops, staff rooms, and other shared commercial spaces .",
+  "cats": [
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0395809a396d46ddb1ed122e89399e84.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "fd9b3af8",
+  "order": 39,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "chair_013",
+  "desc": "Padded Visitor Armchair – A comfortable and durable visitor chair featuring a cushioned seat, supportive padded backrest, and padded armrests on a sturdy steel frame. Ideal for offices, reception areas, waiting rooms, conference spaces, and institutional facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/8cec6297236d46c8b958d29feba78ea0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f9cee2ab",
+  "order": 136,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

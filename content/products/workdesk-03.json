@@ -1,0 +1,23 @@
+{
+  "name": "workdesk_03",
+  "desc": "A premium executive workstation and storage system featuring integrated cabinetry, glass-front display storage, drawers, and dedicated spaces for office appliances. Its spacious work surfaces and organized layout provide a sophisticated, all-in-one solution for executive and management offices .",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Glass"
+  ],
+  "img": [
+    "/img/2b33f403fb6c4d76b0aea606e1e3be18.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4abcae79",
+  "order": 225,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

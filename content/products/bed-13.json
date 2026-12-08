@@ -1,0 +1,24 @@
+{
+  "name": "bed_13",
+  "desc": "Add timeless elegance and functionality to your space with this ornate metal canopy bed , featuring decorative scrollwork, convenient under-bed storage, and coordinating bedside furniture. Its sophisticated, space-conscious design is ideal for bedrooms, guest rooms, staff housing, and residential accommodations .",
+  "cats": [
+    "housing-furniture",
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/d28bc73381ed474092b97c6620d7ce52.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a7065b13",
+  "order": 168,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

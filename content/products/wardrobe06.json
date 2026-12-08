@@ -1,0 +1,23 @@
+{
+  "name": "Wardrobe06",
+  "desc": "Maximize storage and organization with this heavy-duty steel storage cabinet , featuring spacious compartments, adjustable shelving, secure locking doors, and convenient drawers. Built for durability and versatility, it’s an ideal metal storage solution for offices, institutions, dormitories, and commercial spaces .",
+  "cats": [
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5bbd51878b744514b51c1430f8c56a61.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "98c493fe",
+  "order": 42,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

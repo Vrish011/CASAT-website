@@ -1,0 +1,25 @@
+{
+  "name": "chair_016",
+  "desc": "Durable padded classroom chair featuring a comfortable cushioned seat and backrest supported by a sturdy steel frame. The integrated under-seat shelf provides convenient storage for books and supplies, making it ideal for schools, classrooms, training rooms, and educational facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/344091db9e4d4c3ab3d220294f10a997.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1dac93f9",
+  "order": 140,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

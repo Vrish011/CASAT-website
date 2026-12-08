@@ -1,0 +1,26 @@
+{
+  "name": "Barset005",
+  "desc": "Transform any small space with this stylish 2-seater bar set, featuring a durable steel frame, vibrant cushioned seating, and a sleek laminated tabletop. Perfect for cozy breakfasts, casual drinks, or modern café-inspired living.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/f54397502bd24beead54fd933ff55cb9.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "afca6dc7",
+  "order": 9,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

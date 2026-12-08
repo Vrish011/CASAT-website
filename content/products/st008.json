@@ -1,0 +1,38 @@
+{
+  "name": "ST008",
+  "desc": "",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/0602d3a2631c47fea98448fdfd04674e.webp",
+    "/img/16ce01aee00c4eac8bec5df05136b91b.webp"
+  ],
+  "opts": [
+    {
+      "name": "Seat Type",
+      "choices": [
+        "Padded",
+        "Wooden"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "af768d37",
+  "order": 16,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

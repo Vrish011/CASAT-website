@@ -1,0 +1,24 @@
+{
+  "name": "shelf02",
+  "desc": "Maximize organization with this heavy-duty metal shelving unit , featuring multiple open shelves, integrated hanging hooks, and a secure lockable glass-front compartment. Its durable steel construction makes it ideal for offices, workshops, schools, and industrial storage areas.",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/d2e71ac2a96648d19978fc1207b8ef15.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f726f5f7",
+  "order": 49,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

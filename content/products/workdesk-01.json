@@ -1,0 +1,24 @@
+{
+  "name": "workdesk_01",
+  "desc": "A sophisticated executive workstation featuring a spacious curved wood-finish desk, integrated side return, and matching storage hutch with glass-front cabinetry. Designed to combine workspace, organization, and professional style , it is ideal for executive and administrative offices.",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Wood",
+    "Glass"
+  ],
+  "img": [
+    "/img/37124dbf5cab4df284316d68ae7eac93.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0a792a72",
+  "order": 221,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

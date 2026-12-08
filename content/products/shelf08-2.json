@@ -1,0 +1,23 @@
+{
+  "name": "shelf08",
+  "desc": "This heavy-duty metal shelving unit features multiple adjustable shelves for flexible and efficient storage of files, supplies, equipment, and merchandise. Its durable steel construction makes it ideal for offices, warehouses, storerooms, schools, and commercial spaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/254e2da48758435483da7c646cf51a79.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ca7403f2",
+  "order": 57,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

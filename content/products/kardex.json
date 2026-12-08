@@ -1,0 +1,39 @@
+{
+  "name": "Kardex",
+  "desc": "Our Kardex storage solutions provide secure, organized, and easily accessible filing for documents, records, and important materials. Built for durability and efficient space utilization, they are ideal for offices, schools, institutions, and commercial environments .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/fbf9432f85634aabae4f594b5c5b7e50.webp",
+    "/img/7ee58ecaa0434bdda2949eb4425a33c5.webp",
+    "/img/5553a716d5014879a0bd74dd506dfdc0.webp",
+    "/img/4a4b993ffd674bb1a5913f2f8d340e75.webp",
+    "/img/db43fdb9445243c79b1cec8bdbb4b423.webp"
+  ],
+  "opts": [
+    {
+      "name": "Shelf Count",
+      "choices": [
+        "1",
+        "8"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "5f8c60bc",
+  "order": 137,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

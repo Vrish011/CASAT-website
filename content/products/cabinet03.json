@@ -1,0 +1,25 @@
+{
+  "name": "cabinet03",
+  "desc": "6-Compartment Lockable Steel Storage Cabinet – Built for secure, high-capacity organization, this durable metal cabinet features six spacious compartments with individual locking access. Ideal for offices, schools, warehouses, healthcare facilities, and commercial spaces, it provides reliable storage for documents, files, equipment, and supplies.",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/b87976444d994283ae265fe6d2b73e7b.webp",
+    "/img/db941c165803402a9b950bcf5fcf9dae.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "dcb79c8e",
+  "order": 63,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

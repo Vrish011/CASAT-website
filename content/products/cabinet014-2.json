@@ -1,0 +1,23 @@
+{
+  "name": "cabinet014",
+  "desc": "Durable 6-drawer steel medicine storage cabinet designed to keep medications, medical supplies, and healthcare essentials neatly organized and easily accessible. Compartmentalized drawers provide efficient separation and storage, making it ideal for hospitals, clinics, pharmacies, and other healthcare facilities.",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/3af5feb240ea463e87d4ae492ff1b84f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7dfef784",
+  "order": 78,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

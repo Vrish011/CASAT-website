@@ -1,0 +1,23 @@
+{
+  "name": "cupbaord004",
+  "desc": "Heavy-Duty Steel Storage Cabinet – A spacious metal storage cabinet featuring an adjustable shelf and secure door system for flexible, dependable organization. Ideal for offices, warehouses, workshops, schools, and industrial facilities , providing durable storage for equipment, supplies, files, and everyday essentials.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6016562bc52f4c8dbbeccf2825c19818.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2671e357",
+  "order": 37,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

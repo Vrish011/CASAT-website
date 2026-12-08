@@ -1,0 +1,24 @@
+{
+  "name": "shelf01",
+  "desc": "This durable 3-shelf metal bookcase features a sleek silver finish with a stylish wood-grain top, combining strength with a modern professional look. Its spacious open shelving provides convenient storage for books, files, office supplies, and décor—ideal for offices, schools, and workspaces.",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/c35e534470f24719b8580ce0f000fe3f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c3a7d140",
+  "order": 48,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

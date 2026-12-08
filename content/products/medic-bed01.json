@@ -1,0 +1,24 @@
+{
+  "name": "medic_bed01",
+  "desc": "Adjustable Medical Examination Table – A durable, professional exam table featuring a comfortable padded surface with an adjustable backrest for flexible patient positioning. Its sturdy steel frame makes it ideal for clinics, hospitals, medical offices, and healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/d74c9b79f0c94e8c8b51a217bee20300.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "fcc168d1",
+  "order": 111,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

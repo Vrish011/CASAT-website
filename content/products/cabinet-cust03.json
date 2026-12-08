@@ -1,0 +1,25 @@
+{
+  "name": "cabinet-cust03",
+  "desc": "This steel combination storage and filing cabinet features spacious lockable upper storage with two convenient filing drawers for organized document management. Its durable metal construction and space-saving design make it ideal for offices, schools, institutions, and commercial workspaces .",
+  "cats": [
+    "custom",
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a0d9385ca80043a9b06d7be01bac631f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8c8a084a",
+  "order": 74,
+  "sectors": [
+    "Storage",
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "bedside cabnet fr bedrrom",
+  "desc": "Keep essentials organized and secure with this durable metal bedside cabinet , featuring a convenient upper drawer, spacious lower compartment, internal shelving, and lockable storage. Its compact, heavy-duty design is ideal for bedrooms, dormitories, hostels, staff housing, and institutional facilities .",
+  "cats": [
+    "housing-furniture",
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/569d544900ab4cccbdb2d1e1ea8add98.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "cd38756b",
+  "order": 171,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

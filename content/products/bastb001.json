@@ -1,0 +1,48 @@
+{
+  "name": "BASTB001",
+  "desc": "Upgrade your seating with this modern bar stool, featuring a durable steel frame and a plush cushioned seat for exceptional comfort. Built to withstand everyday use while adding a sleek, contemporary touch to any bar or dining space.",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/ce705cd9d99a453985571c93643b0e8d.webp",
+    "/img/065f88de9b1d42f6bbe7aaa27fab7ed3.webp",
+    "/img/1a4492ff95e9413db78cbf672831dfe9.webp"
+  ],
+  "opts": [
+    {
+      "name": "Back Presence",
+      "choices": [
+        "Padded Backrest",
+        "No Padded Backrest"
+      ]
+    },
+    {
+      "name": "Finish Style",
+      "choices": [
+        "Wood",
+        "Regular"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "9cf23de5",
+  "order": 12,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

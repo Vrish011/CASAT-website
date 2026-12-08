@@ -1,0 +1,23 @@
+{
+  "name": "conftable_01",
+  "desc": "Wood-Finish Conference Table – A spacious and professional conference table featuring a rich wood-grain finish, sturdy reinforced frame, and integrated modesty panel . Ideal for conference rooms, boardrooms, meeting spaces, training facilities, and executive offices .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/3f39ca2f6bfe4cfdb62b46cc1e734062.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "86955f85",
+  "order": 150,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

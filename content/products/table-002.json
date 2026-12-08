@@ -1,0 +1,23 @@
+{
+  "name": "table_002",
+  "desc": "A versatile folding table featuring a durable work surface and sturdy metal frame designed for quick setup and convenient storage. Its compact folding design makes it ideal for offices, schools, training rooms, events, and multipurpose spaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ec4248a286044d5fae790768f498bbf0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ac6ebea2",
+  "order": 229,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

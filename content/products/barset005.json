@@ -1,0 +1,25 @@
+{
+  "name": "Barset005",
+  "desc": "Crafted with a durable powder-coated steel frame and rich wooden tabletop, seats, and backrests, this bar set offers the perfect balance of style, comfort, and durability. Ideal for cafés, restaurants, office breakrooms, and modern residential spaces.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6ab5cc328281410cbe316a439bc5d91e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "87bf95d5",
+  "order": 4,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    true
+  ]
+}

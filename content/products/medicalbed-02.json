@@ -1,0 +1,33 @@
+{
+  "name": "medicalbed_02",
+  "desc": "Medical Examination Table with Storage – A durable, multi-purpose examination table featuring a comfortable padded surface, adjustable backrest, integrated storage drawers, open shelving, and a convenient pull-out step . Ideal for hospitals, clinics, medical offices, and healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Upholstered"
+  ],
+  "img": [
+    "/img/f558eab6ff344d919011de8b0c440feb.webp",
+    "/img/aec666b3d94d4bceb04c41ea331058d8.webp"
+  ],
+  "opts": [
+    {
+      "name": "Draw count",
+      "choices": [
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "e189458b",
+  "order": 112,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

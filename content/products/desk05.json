@@ -1,0 +1,23 @@
+{
+  "name": "desk05",
+  "desc": "A modern curved workstation desk featuring a spacious work surface, dual cable-management ports, and a convenient pull-out keyboard tray. Its durable metal construction and clean, ergonomic design make it ideal for offices, schools, computer labs, and professional workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ca4093d6bffb4e998192a3fa157aeb3b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5bd61134",
+  "order": 202,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

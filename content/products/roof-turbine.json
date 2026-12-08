@@ -1,0 +1,23 @@
+{
+  "name": "Roof Turbine",
+  "desc": "A durable roof turbine ventilator designed to improve natural airflow by removing hot, stale air from enclosed spaces. Its corrosion-resistant metal construction provides reliable, energy-efficient ventilation for industrial, commercial, and residential buildings.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/33c30d565adc4d35bfee322b0eb2af87.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1631e70c",
+  "order": 182,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    true
+  ]
+}

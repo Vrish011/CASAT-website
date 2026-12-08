@@ -1,0 +1,24 @@
+{
+  "name": "desk09",
+  "desc": "A spacious dual workstation designed to comfortably accommodate two users, featuring durable wood-finish work surfaces, privacy panels, and a raised rear shelf. The integrated lockable drawer unit provides convenient shared storage, making it ideal for offices, schools, and administrative environments .",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/58a10693ddc44d008dba9aabbfc445d4.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "afb73425",
+  "order": 223,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Barset008",
+  "desc": "Enjoy every game night with this specially designed All Fours Table Set , featuring a spacious playing surface, sturdy steel frame, and four comfortable padded chairs. Built for hours of competitive play, it's the perfect centerpiece for family gatherings and lime sessions.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/a9188815084b4127b14652a3f413ecf0.webp",
+    "/img/f62e0b867c6a4557ad16302c2feecf6b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d4096d81",
+  "order": 11,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

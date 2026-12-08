@@ -1,0 +1,23 @@
+{
+  "name": "table_006",
+  "desc": "A durable all-metal table featuring a spacious rectangular work surface and sturdy four-leg frame for reliable everyday use. Its simple, versatile design makes it ideal for offices, schools, workshops, laboratories, and commercial environments",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/22e424a1a26a419b9c451831db652144.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "50688e51",
+  "order": 233,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "conftable_06",
+  "desc": "Boat-Shaped Conference Table with Pop-Up Power Outlets – A modern executive conference table featuring a distinctive boat-shaped design, contrasting wood finish, and two integrated pop-up electrical outlets for convenient device connectivity. Ideal for boardrooms, conference rooms, executive offices, and collaborative meeting spaces .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/537102cae0f44beba5fb37b156cfe61e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f353535c",
+  "order": 155,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

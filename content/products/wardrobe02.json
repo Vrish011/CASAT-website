@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe02",
+  "desc": "Multi-Purpose Steel Wardrobe Cabinet – Maximize storage with this durable steel wardrobe featuring multiple shelves, a spacious hanging section, and secure double doors. Perfect for offices, schools, staff rooms, factories, dormitories, and commercial facilities , combining organized storage with long-lasting durability.",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/948ef13b4db94e9880001826273491d4.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "610742ff",
+  "order": 34,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

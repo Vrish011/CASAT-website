@@ -1,0 +1,25 @@
+{
+  "name": "table_011",
+  "desc": "A durable square table featuring a laminated wood-finish top with protective edging and a sturdy reinforced metal frame. Its spacious, versatile design makes it ideal for meeting rooms, offices, schools, cafeterias, and collaborative spaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Laminate"
+  ],
+  "img": [
+    "/img/66d639b1c8bb41b08a52fad8dfec9243.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "80f85f2d",
+  "order": 239,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

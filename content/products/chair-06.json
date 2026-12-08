@@ -1,0 +1,25 @@
+{
+  "name": "chair_06",
+  "desc": "Padded Steel Visitor Chair – A sleek, durable seating option featuring a comfortable padded seat and backrest supported by a sturdy powder-coated steel frame. Its simple, space-efficient design is ideal for offices, waiting areas, schools, conference rooms, and institutional facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/e5dafbf4822f416b9ffb04d8998a853c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0af84b37",
+  "order": 129,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

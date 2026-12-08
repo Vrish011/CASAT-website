@@ -1,0 +1,25 @@
+{
+  "name": "flip cabinet",
+  "desc": "This durable 3-drawer steel filing cabinet combines a convenient upper flipper compartment with two spacious filing drawers for organized document storage. Its secure locking system and heavy-duty construction make it ideal for offices, schools, and commercial workspaces .",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a3257586f37e4e3a866ea9668b52faf6.webp",
+    "/img/280747bf3ce94dbda58607b54e10e1c9.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8ff02574",
+  "order": 60,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

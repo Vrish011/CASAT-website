@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe09",
+  "desc": "Upgrade your space with this durable steel wardrobe and dressing cabinet , featuring spacious shelving, a hanging compartment, integrated mirror, and multiple storage drawers. Its all-in-one design provides convenient, organized storage for bedrooms, dormitories, staff housing, and institutional facilities .",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ada1c10ba8ec487bb836e863c0932ca4.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "612dfd43",
+  "order": 46,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

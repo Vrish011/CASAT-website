@@ -1,0 +1,26 @@
+{
+  "name": "BAST016",
+  "desc": "Designed with a sleek powder-coated steel frame and a comfortable padded seat, this bar stool delivers the perfect blend of durability and modern style. Its clean, minimalist design makes it an ideal addition to kitchens, bars, cafés, and commercial spaces.",
+  "cats": [
+    "restaurantbar-seating",
+    "stools",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/0023f970691d4d5ca0a74c95f3684502.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "59bf29b3",
+  "order": 22,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "bed_12",
+  "desc": "Add elegance and functionality to any bedroom with this ornate metal single bed , featuring decorative scrollwork and convenient overhead storage. Its sturdy construction and classic design make it ideal for bedrooms, dormitories, guest rooms, and staff housing .",
+  "cats": [
+    "housing-furniture",
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ccd6e4c0e77842648adddedbcbc3cf94.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e4f0aef8",
+  "order": 167,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "cubicles",
+  "desc": "A versatile range of modular office cubicles and workstation partitions designed to create organized, private, and productive workspaces. Available in multiple configurations, finishes, and panel styles to suit offices, call centres, reception areas, and commercial environments .",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/623a151128e4462481ff486890aa5d56.webp",
+    "/img/66918d2470aa4646aa5b8416d2d60dc6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "6902f46f",
+  "order": 172,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

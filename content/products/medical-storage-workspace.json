@@ -1,0 +1,23 @@
+{
+  "name": "Medical Storage Workspace",
+  "desc": "A customized medical storage and workspace solution featuring extensive cabinetry, open shelving, glass-front compartments, and durable work surfaces. Designed for efficient organization and accessibility, it is ideal for hospitals, clinics, pharmacies, laboratories, and other healthcare facilities",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Glass"
+  ],
+  "img": [
+    "/img/9c624f19107e4caeb3f4af3eac5b2ad3.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9fac4ae2",
+  "order": 220,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

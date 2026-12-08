@@ -1,0 +1,27 @@
+{
+  "name": "House_style",
+  "desc": "Our residential housing solutions combine modern design, durable construction, and practical layouts to create comfortable homes for everyday living. Available in a variety of styles and configurations, each home is thoughtfully designed to offer quality, functionality, and lasting value for homeowners.",
+  "cats": [
+    "residential-solutions"
+  ],
+  "mats": [],
+  "img": [
+    "/img/0f41bf439ba94be28fd0bdc7a7d8c3d1.webp",
+    "/img/a93d605f9c4b46a2bae383547249e1f0.webp",
+    "/img/1b413062daf94f1896f10743ba1f9a33.webp",
+    "/img/d81ad152f6a9476087768db11bfd1c38.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "884ffe61",
+  "order": 214,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

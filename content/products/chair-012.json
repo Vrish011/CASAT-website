@@ -1,0 +1,26 @@
+{
+  "name": "chair_012",
+  "desc": "Comfortable padded armchair featuring a cushioned seat and backrest, sturdy steel frame, and smooth wooden armrests for added support. Its durable, professional design is ideal for offices, waiting rooms, reception areas, conference rooms, and institutional spaces .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/756e45009c334d0d873dce5697245bc2.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e45a42d2",
+  "order": 135,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

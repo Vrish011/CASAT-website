@@ -1,0 +1,23 @@
+{
+  "name": "sch_desk07",
+  "desc": "Classic wooden school desk and bench set crafted with a durable solid-wood construction and a warm natural finish. The spacious writing surface and integrated bench provide a sturdy, practical seating solution for classrooms, schools, and educational facilities.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/2d00c9bad37d44759e09a005409334ff.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0000f8c8",
+  "order": 103,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

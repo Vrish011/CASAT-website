@@ -1,0 +1,24 @@
+{
+  "name": "bed_07",
+  "desc": "Designed for dependable everyday use, this durable metal bunk bed provides two comfortable sleeping levels while maximizing valuable floor space. Its sturdy, practical construction makes it ideal for dormitories, hostels, staff housing, bedrooms, and institutional accommodations .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/9fb88f7e5fe54aaab63bc5466d43fe75.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d4b7b1f8",
+  "order": 162,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

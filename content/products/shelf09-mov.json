@@ -1,0 +1,23 @@
+{
+  "name": "shelf09 mov",
+  "desc": "This mobile metal shelving cart features three spacious storage levels and smooth-rolling caster wheels for easy transport and convenient organization. Its durable steel construction makes it ideal for offices, warehouses, workshops, schools, and commercial environments .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/e887b52cecfe425eb44aadca3d41c04d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "272735c4",
+  "order": 58,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

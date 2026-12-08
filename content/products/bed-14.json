@@ -1,0 +1,24 @@
+{
+  "name": "bed_14",
+  "desc": "Create a productive, organized workspace with this durable metal computer desk , featuring spacious overhead shelving, a generous work surface, and convenient lockable drawer storage. Complete with a matching chair, it’s ideal for home offices, student rooms, dormitories, and professional workspaces .",
+  "cats": [
+    "housing-furniture",
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/795158ef637a4d4e9d73040e968fa363.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "79ce8d4e",
+  "order": 169,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

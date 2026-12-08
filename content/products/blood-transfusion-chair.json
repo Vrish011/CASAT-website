@@ -1,0 +1,27 @@
+{
+  "name": "blood transfusion chair",
+  "desc": "Blood Transfusion Chair – A durable medical blood transfusion chair designed with comfortable padded seating and a sturdy metal frame for dependable patient support. The integrated side support/table provides convenient positioning during blood transfusions, blood collection, and other clinical procedures , making it ideal for hospitals, clinics, and blood donation centers.",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/1f42c787ee5f496f8a10ed1057a16706.webp",
+    "/img/ef44f0d9057e4e90b29864598f03e863.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8bcfd07b",
+  "order": 127,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

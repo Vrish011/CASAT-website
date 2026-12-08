@@ -1,0 +1,23 @@
+{
+  "name": "Safety Box",
+  "desc": "A durable lockable metal security box designed for safe and organized storage of documents, valuables, equipment, and other important items. Its sturdy steel construction, secure keyed locking system, and practical interior provide reliable storage for offices, schools, commercial facilities, and industrial environments.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/cf234212b6ea47aa943825829d94af69.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "247c090c",
+  "order": 181,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

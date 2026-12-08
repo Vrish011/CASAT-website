@@ -1,0 +1,23 @@
+{
+  "name": "sch_desk05",
+  "desc": "Durable steel student desk designed for classrooms, training rooms, and educational environments. Its sturdy metal frame, spacious work surface, and reinforced construction provide reliable everyday performance with a clean, space-efficient design.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/474c532625744627b40343f167c6bfa2.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5964f7f0",
+  "order": 100,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "green locker",
+  "desc": "Durable single-door metal locker designed for secure personal storage in schools, workplaces, gyms, and industrial facilities. Features a ventilated door, sturdy steel construction, and lockable handle for reliable, organized storage of clothing, uniforms, and personal belongings.",
+  "cats": [
+    "lockers"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/018b8cdb5b084f998631203aaec5e576.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "fbc7be48",
+  "order": 82,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

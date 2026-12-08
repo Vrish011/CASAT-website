@@ -1,0 +1,23 @@
+{
+  "name": "conftable_04",
+  "desc": "Executive Wood Conference Table – A sophisticated boardroom table featuring a rich wood-grain finish, spacious work surface, and distinctive curved pedestal supports . Perfect for executive offices, boardrooms, conference rooms, and professional meeting spaces .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/499852721ba8476caec294e64c24dd4a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "01c6bfa5",
+  "order": 153,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

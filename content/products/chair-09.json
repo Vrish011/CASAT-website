@@ -1,0 +1,26 @@
+{
+  "name": "chair_09",
+  "desc": "Versatile multi-purpose chairs available in both cushioned and wood-finish seating options, each supported by a durable metal frame for reliable everyday use. Their simple, practical design makes them ideal for schools, offices, waiting areas, community spaces, training rooms, and institutional facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/14dedbeb758e48629cb821b5d0b34e14.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d91740ac",
+  "order": 132,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

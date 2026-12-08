@@ -1,0 +1,34 @@
+{
+  "name": "chair_08",
+  "desc": "Multi-Seat Waiting Chairs – Durable and comfortable connected seating designed to provide efficient seating for multiple users while maximizing available space. Featuring sturdy metal construction and supportive seating, they are ideal for reception areas, offices, hospitals, clinics, schools, airports, and other public waiting areas .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/85bc992e005c4800869d86e3f0f7bd96.webp",
+    "/img/b9cebaa29e5c4ede9a3da7dcf309beb8.webp"
+  ],
+  "opts": [
+    {
+      "name": "Style Type",
+      "choices": [
+        "1",
+        "2"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "54fe75e2",
+  "order": 131,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

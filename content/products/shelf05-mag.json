@@ -1,0 +1,21 @@
+{
+  "name": "shelf05 mag",
+  "desc": "This durable gondola shelving unit provides spacious, easy-access display storage for groceries, packaged goods, and retail merchandise. Its versatile design is ideal for supermarkets, grocery stores, convenience stores, and other retail spaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [],
+  "img": [
+    "/img/a4b984b847c64d59b249b89cf8316f18.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "6af2fb20",
+  "order": 52,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

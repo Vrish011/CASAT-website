@@ -1,0 +1,25 @@
+{
+  "name": "desk07",
+  "desc": "A durable office workstation with an integrated clear sneeze guard , designed to help reduce the spread of airborne droplets while maintaining visibility and communication. The spacious work surface and built-in three-drawer pedestal provide a practical solution for offices, reception areas, schools, and customer-service environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/974ac408caf24e69a47e24c81d20aa10.webp",
+    "/img/91dcfd2c7e6047a095d4d5975139119c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "bc9245d8",
+  "order": 204,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

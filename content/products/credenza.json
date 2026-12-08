@@ -1,0 +1,26 @@
+{
+  "name": "Credenza",
+  "desc": "Our credenza collection offers durable and versatile storage solutions with spacious compartments, shelving, drawers, and secure glass-front options. Designed for organized, professional storage , these units are ideal for offices, schools, institutions, and commercial environments.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/70f3a68bb3a648e0846179c48d1ee561.webp",
+    "/img/df378b46405e4407bd9e9eab5343fe54.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "467d9a88",
+  "order": 211,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

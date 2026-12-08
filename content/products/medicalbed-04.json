@@ -1,0 +1,24 @@
+{
+  "name": "medicalbed_04",
+  "desc": "Adjustable Hospital Patient Bed – A durable medical bed featuring a sturdy steel frame, protective side rails, comfortable padded mattress, adjustable backrest, and smooth-rolling casters . Designed for reliable patient care in hospitals, clinics, nursing facilities, and healthcare centers .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/0349c4b5e32a4147804dcb8d8de9e738.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "80a7e875",
+  "order": 120,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

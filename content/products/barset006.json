@@ -1,0 +1,25 @@
+{
+  "name": "Barset006",
+  "desc": "A square, high-top table with a white pedestal base is accompanied by four bar-height chairs featuring white metal frames and bright orange upholstered seats and backs. This clean, modern dining set is arranged symmetrically around the table on a white background.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/b09401c073514626af7afd4e0908d0fb.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "584b897f",
+  "order": 2,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

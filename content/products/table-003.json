@@ -1,0 +1,24 @@
+{
+  "name": "table_003",
+  "desc": "A stylish glass-top coffee table featuring a durable metal frame and spacious lower shelf for convenient storage or display. Its modern design combines functionality and elegance , making it ideal for offices, reception areas, lounges, and waiting rooms.",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/5fcfd7f76b894a20bb46520be028bd7b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8e2f7900",
+  "order": 230,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

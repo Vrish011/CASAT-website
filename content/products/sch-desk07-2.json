@@ -1,0 +1,23 @@
+{
+  "name": "sch_desk07",
+  "desc": "Versatile triangular classroom activity table featuring a durable work surface and sturdy metal frame for reliable everyday use. Its space-efficient shape is ideal for collaborative learning, group configurations, classrooms, training rooms, and educational environments.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/03a5c77b6cce42e880b575d941e4b495.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9d7d6741",
+  "order": 108,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

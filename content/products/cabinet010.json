@@ -1,0 +1,24 @@
+{
+  "name": "cabinet010",
+  "desc": "This 3-drawer steel filing cabinet with wood top combines durable document storage with a clean, professional finish. Its spacious smooth-gliding drawers provide convenient organization for files, folders, records, and office documents , making it ideal for offices, schools, and commercial workspaces.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/95b81c7b2832463da3f22377541abba8.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "c208e419",
+  "order": 71,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

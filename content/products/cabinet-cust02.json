@@ -1,0 +1,26 @@
+{
+  "name": "cabinet-cust02",
+  "desc": "This steel storage and filing cabinet combines secure glass-door display storage with two spacious lower filing drawers for efficient organization. Featuring adjustable shelving and lockable compartments, it’s ideal for offices, schools, healthcare facilities, and commercial workspaces .",
+  "cats": [
+    "custom",
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/0882a1d960dd4f3880d59e249bb9dca4.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ec62a3c6",
+  "order": 66,
+  "sectors": [
+    "Storage",
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "bed_09",
+  "desc": "Built for strength and everyday reliability, this durable metal single bed features a sturdy frame and solid platform for dependable mattress support. Its simple, space-efficient design makes it ideal for dormitories, hostels, staff housing, bedrooms, and institutional facilities .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/c0857449157843d89825b247afd3ae2d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "95608224",
+  "order": 164,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

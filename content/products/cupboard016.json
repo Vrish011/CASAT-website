@@ -1,0 +1,23 @@
+{
+  "name": "Cupboard016",
+  "desc": "Upgrade your workspace with durable steel storage cabinets designed for secure, organized storage. With a professional finish, spacious interiors, and lockable doors, they’re ideal for offices, schools, workshops, medical facilities, and commercial spaces.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ae229ef8d8034284812dc25445e56bcc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b3ef7d6a",
+  "order": 27,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

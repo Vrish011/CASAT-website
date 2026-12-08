@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe08",
+  "desc": "Keep clothing and personal items organized with this durable steel wardrobe cabinet , featuring a spacious hanging compartment and convenient built-in drawer. Its sturdy, practical design makes it ideal for bedrooms, dormitories, staff housing, and institutional facilities .",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4a1c5f798bb249a489535da28e5597c5.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7b6e1008",
+  "order": 47,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

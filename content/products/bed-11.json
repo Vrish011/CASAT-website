@@ -1,0 +1,32 @@
+{
+  "name": "bed_11",
+  "desc": "",
+  "cats": [
+    "housing-furniture",
+    "bedroom-furniture"
+  ],
+  "mats": [],
+  "img": [
+    "/img/b230aa429ee04e309f2cea40396d3c15.webp",
+    "/img/c00907b8e356424293f1925d9f933860.webp"
+  ],
+  "opts": [
+    {
+      "name": "Bed Feature",
+      "choices": [
+        "Cabinet",
+        "No cabinet"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "366bdf13",
+  "order": 166,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

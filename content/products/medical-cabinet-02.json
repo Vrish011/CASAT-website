@@ -1,0 +1,27 @@
+{
+  "name": "medical cabinet_02",
+  "desc": "Lockable Steel Medicine Cabinet – A compact, durable metal cabinet designed for the secure storage of medications, medical supplies, and other controlled items . Featuring a sturdy steel construction and key-locking door, it is ideal for hospitals, clinics, pharmacies, laboratories, and healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4fae4f8116cf4684ad7694f5b7852aac.webp",
+    "/img/556e479699c446de934b64b4ad2bede0.webp",
+    "/img/5c8a5f31aff24f56ab847fce82c83df6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1c5e0d75",
+  "order": 114,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

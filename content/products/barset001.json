@@ -1,0 +1,26 @@
+{
+  "name": "Barset001",
+  "desc": "Elevate your space with this stylish 4-seater bar set, featuring a durable laminated tabletop, sturdy steel frame, and comfortable padded seating. Perfect for homes, cafés, bars, and entertainment areas.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/395d6ce3723f463ea8853e8a801198de.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4409471a",
+  "order": 1,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

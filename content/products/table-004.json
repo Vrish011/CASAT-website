@@ -1,0 +1,23 @@
+{
+  "name": "table_004",
+  "desc": "A durable metal coffee table featuring a spacious top surface and integrated lower magazine shelf for convenient storage and organization. Its sturdy, practical design makes it ideal for offices, reception areas, waiting rooms, lounges, and commercial spaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/b8c172344a44450c8513cf60e5532eb7.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e4f1c24c",
+  "order": 231,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

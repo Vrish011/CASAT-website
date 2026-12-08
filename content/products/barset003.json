@@ -1,0 +1,25 @@
+{
+  "name": "Barset003",
+  "desc": "Bring comfort and contemporary style to your dining space with this elegant 4-seater dining set, featuring a durable steel frame and plush cushioned seating. Built for everyday use, it offers the perfect balance of lasting durability and modern appeal.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/9ae7f50078f0421e9faf61af0772ad0e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5d5e6c7b",
+  "order": 8,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

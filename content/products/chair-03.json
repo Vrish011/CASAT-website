@@ -1,0 +1,23 @@
+{
+  "name": "chair_03",
+  "desc": "All-Metal Visitor Arm Chair – A durable, low-maintenance seating solution featuring a sturdy steel construction, integrated armrests, and supportive backrest. Ideal for offices, waiting areas, schools, institutions, reception areas, and commercial facilities .",
+  "cats": [
+    "chairs"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/b3420163838943a3a65221e22900475d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ccf609dd",
+  "order": 123,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

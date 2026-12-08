@@ -1,0 +1,25 @@
+{
+  "name": "conftable_03",
+  "desc": "Modular Executive Conference Table – A spacious, professional meeting table featuring a rich polished wood finish, modular tabletop design, and sturdy reinforced supports . Ideal for boardrooms, conference rooms, corporate offices, training centers, and large meeting spaces .",
+  "cats": [
+    "conference-tables"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/9c963db330ac47628889baa758dc633e.webp",
+    "/img/0d6aebbb2e7945918eb9cf7b638c3ee9.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "73d58b4b",
+  "order": 152,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

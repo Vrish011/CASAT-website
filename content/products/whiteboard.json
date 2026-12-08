@@ -1,0 +1,33 @@
+{
+  "name": "whiteboard.",
+  "desc": "Durable freestanding display and presentation board featuring a large writing/display surface supported by a sturdy steel frame. Its wide, stable base makes it ideal for classrooms, training facilities, offices, and collaborative learning environments.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/b41082ad6be549d0a1914793c223e89d.webp",
+    "/img/7a4b6bfa343f40d4815ee9e4c2b90cdd.webp"
+  ],
+  "opts": [
+    {
+      "name": "Size",
+      "choices": [
+        "Small",
+        "Large"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "6a2f9b55",
+  "order": 102,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

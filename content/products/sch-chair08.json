@@ -1,0 +1,25 @@
+{
+  "name": "sch_chair08",
+  "desc": "Durable all-steel classroom chair designed for dependable everyday use in schools, training rooms, and institutional environments. Its sturdy metal construction, supportive backrest, and spacious seat provide a practical, low-maintenance seating solution built for long-lasting performance.",
+  "cats": [
+    "school-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/636f5cfd1877482786cf4e7bfba4c57a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "6550d18c",
+  "order": 105,
+  "sectors": [
+    "School",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_03",
+  "desc": "A professional L-shaped reception workstation featuring a spacious work surface, raised transaction counter, integrated drawer storage, and convenient organizational compartments. Its durable construction and practical layout make it ideal for reception areas, offices, administrative spaces, and customer service environments . Dimensions: 10 inch Reception Station with a 10 inch Transaction Counter and a 48x24 Return",
+  "cats": [
+    "desks",
+    "workstation"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/d547e9422b7d40de9ece6ddd3100a666.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9cdd53d9",
+  "order": 192,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

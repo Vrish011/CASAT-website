@@ -1,0 +1,44 @@
+{
+  "name": "ST002",
+  "desc": "Elevate your space with our premium Bar Stool Collection, crafted for comfort, durability, and modern style. Available in a variety of designs and finishes, each stool is built with quality materials to complement homes, cafés, restaurants, bars, and commercial spaces.",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Upholstered"
+  ],
+  "img": [
+    "/img/b75e43b6068b4e918466feaaf1413a00.webp",
+    "/img/c267c8f1a6d6487bacabc3408d54c288.webp",
+    "/img/cc57c4a980624c2d896f44b8aa618ef7.webp",
+    "/img/d98c0ed4ed7c4e6fb78c504428a9521e.webp",
+    "/img/7eba5eb495d54f0695d9ba013733be1e.webp"
+  ],
+  "opts": [
+    {
+      "name": "Stool Top Style",
+      "choices": [
+        "Padded Seating",
+        "Padded Seating+Backrest",
+        "Non-Padded"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "cdd0ac1e",
+  "order": 17,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "workdesk_02",
+  "desc": "An elegant senior executive workstation featuring a spacious premium wood-finish desk, decorative front detailing, and integrated overhead cabinetry for convenient storage and display. Its sophisticated design creates a distinguished and professional centerpiece for executive and management offices .",
+  "cats": [
+    "workstation"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/1a1b360e22eb408caca845d9090b7c46.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b56d296a",
+  "order": 224,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

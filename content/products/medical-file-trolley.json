@@ -1,0 +1,23 @@
+{
+  "name": "medical file trolley",
+  "desc": "Mobile Hospital Records Trolley – A durable steel records cart designed for the organized and secure storage of patient files, medical documents, and healthcare records . Featuring divided file compartments, lockable storage, a convenient work surface, and smooth-rolling casters, it is ideal for hospitals, clinics, and medical facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/982907191b454b879b6afa5cab1a9523.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2a060b7c",
+  "order": 117,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

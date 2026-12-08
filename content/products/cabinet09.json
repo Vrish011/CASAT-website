@@ -1,0 +1,23 @@
+{
+  "name": "Cabinet09",
+  "desc": "This steel sliding-door storage cabinet offers durable, space-efficient organization for files, supplies, equipment, and workplace essentials. Its smooth sliding door design and sturdy metal construction make it ideal for offices, schools, workshops, and commercial storage areas .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0e5e3500a28d4bb18ee7109b3b83ed42.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5a518eda",
+  "order": 70,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

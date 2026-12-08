@@ -1,0 +1,25 @@
+{
+  "name": "SC-CUST02",
+  "desc": "A durable steel storage cabinet featuring a clean, minimalist design with double doors and a secure central locking handle. Its spacious interior is ideal for organizing files, equipment, supplies, and other essentials, making it a practical choice for offices, schools, workshops, and commercial spaces .",
+  "cats": [
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/abe2891f8a354029b7ea6530cff9bf8b.webp",
+    "/img/474b7a898b01426db52fe10773cbebe0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8f7e9a91",
+  "order": 31,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

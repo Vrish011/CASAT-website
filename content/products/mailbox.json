@@ -1,0 +1,37 @@
+{
+  "name": "Mailbox",
+  "desc": "Our metal mailbox collection provides secure, durable, and organized solutions for receiving and storing mail in residential, commercial, and institutional environments. Available in a variety of sizes, configurations, and compartment styles, these mailboxes feature sturdy steel construction and secure locking systems for reliable everyday use.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2dbff0d7a9df466e801975d35aa1a0f9.webp",
+    "/img/4f9cbea9eb484c68b1ce0bdf54014629.webp",
+    "/img/9b0ab51e13a44f8c8ee089b61c43c562.webp",
+    "/img/d074f0c3c447495b97cb46e6563b6c9d.webp",
+    "/img/b4bdbfdd4b3342acb19f126d38c7aa4a.webp",
+    "/img/32cb18be6cdb4564acfbaa5cd0976a48.webp",
+    "/img/706c1b0932b54a42be0cad2afb53f89f.webp",
+    "/img/2d6617e311f24ec0aad4aef33eeceb1a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "917b2eb6",
+  "order": 180,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

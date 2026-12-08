@@ -1,0 +1,24 @@
+{
+  "name": "shelf08",
+  "desc": "This glass-front metal shelving cabinet provides a clean, professional solution for displaying and organizing books, files, supplies, and other materials while keeping them protected. Its durable steel construction and spacious multi-level shelving make it ideal for offices, schools, libraries, and commercial spaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/be024a6b74554f599b22a0b96defbc18.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9ea074a9",
+  "order": 56,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "BARSET009",
+  "desc": "Bring people together in comfort and style with our durable conference and dining table set, designed for everyday use and lasting performance. Perfect for offices, restaurants, meeting rooms, and family spaces, it offers the ideal blend of elegance, comfort, and reliability.",
+  "cats": [
+    "bar-sets",
+    "restaurant-furniture"
+  ],
+  "mats": [],
+  "img": [
+    "/img/3a95c830841c49d49209ab1173d17a40.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "fa25d493",
+  "order": 19,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

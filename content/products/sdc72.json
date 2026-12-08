@@ -1,0 +1,25 @@
+{
+  "name": "SDC72",
+  "desc": "Upgrade your storage with this durable steel sliding-door cabinet , designed to provide practical, space-efficient organization for offices, schools, workshops, and commercial environments. Its adjustable shelving offers flexible storage for files, supplies, equipment, and everyday essentials, while the sleek sliding doors provide a clean, professional appearance and help maximize floor space.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/070988a4f8194a499637ee2479e76799.webp",
+    "/img/453a7ed807a546299cbb714b4d75edde.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "85d687c4",
+  "order": 29,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

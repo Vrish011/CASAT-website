@@ -1,0 +1,23 @@
+{
+  "name": "cabinet015",
+  "desc": "Durable double-door steel storage cabinet featuring ventilated mesh panels for improved airflow and a secure locking handle for added protection. Its spacious interior and heavy-duty metal construction make it ideal for offices, schools, workshops, industrial facilities, and general equipment storage .",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/1c028158f3bf46919633d2f5b681e472.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ef8f000e",
+  "order": 80,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

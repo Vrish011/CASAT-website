@@ -1,0 +1,23 @@
+{
+  "name": "Mobile First Aid Box",
+  "desc": "A durable portable first aid box designed for secure and organized storage of essential medical supplies. Featuring divided interior compartments, a sturdy metal construction, and convenient carrying handle, it is ideal for workplaces, schools, industrial facilities, and emergency-response areas .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/d080b9589fd14289953fa77111bbf2f0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "86bdac14",
+  "order": 213,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

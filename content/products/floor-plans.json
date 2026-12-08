@@ -1,0 +1,31 @@
+{
+  "name": "Floor Plans",
+  "desc": "",
+  "cats": [
+    "residential-solutions"
+  ],
+  "mats": [],
+  "img": [
+    "/img/cfc36c20815643a793f1907b117f692a.webp",
+    "/img/0d88a9cffb1a4dca9ae8da1ad637bf3e.webp"
+  ],
+  "opts": [
+    {
+      "name": "Floor Plan",
+      "choices": [
+        "31x25",
+        "38x16"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "274034d3",
+  "order": 216,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

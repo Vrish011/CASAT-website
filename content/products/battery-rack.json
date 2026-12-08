@@ -1,0 +1,23 @@
+{
+  "name": "battery rack",
+  "desc": "Heavy-duty steel battery storage rack designed to safely organize and support multiple batteries in industrial and commercial environments. Its durable multi-tier construction provides convenient access, efficient storage, and reliable support for battery rooms, workshops, and maintenance facilities.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/7db5f6006eec425a99d08b1b4ed883bc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b9949aeb",
+  "order": 85,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

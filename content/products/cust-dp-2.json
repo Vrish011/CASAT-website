@@ -1,0 +1,24 @@
+{
+  "name": "CUST-DP",
+  "desc": "A durable double-pedestal executive desk featuring a spacious wood-finish work surface and generous built-in drawer storage. Its sturdy metal construction and professional design make it ideal for offices, administrative spaces, schools, and commercial work environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0bc67d39f4ac482f884fd03d6cd9ac0c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7198c162",
+  "order": 189,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

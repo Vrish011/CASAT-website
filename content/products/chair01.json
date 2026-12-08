@@ -1,0 +1,25 @@
+{
+  "name": "chair01",
+  "desc": "Foldable All-Purpose Padded Chair – A practical, space-saving chair featuring a comfortable padded seat and backrest supported by a durable steel frame. Its folding design allows for easy storage and transport , making it ideal for schools, offices, events, meeting rooms, and multipurpose facilities.",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/fa0de5be31d340afb361932fe6697685.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0dd5eede",
+  "order": 121,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

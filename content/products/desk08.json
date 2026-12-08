@@ -1,0 +1,23 @@
+{
+  "name": "desk08",
+  "desc": "A durable metal work table featuring a spacious work surface with raised side and rear panels to help contain materials and keep the workspace organized. Two integrated drawers provide convenient storage, making it ideal for laboratories, workshops, schools, and industrial environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/95a5f530525b42f0a86e229ea3657f79.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b1b8ce34",
+  "order": 206,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "sch_desk09",
+  "desc": "Durable classroom desk and bench set featuring a spacious work surface paired with comfortable wooden seating and a supportive backrest. Built with sturdy metal frames for long-lasting performance, it’s ideal for schools, lecture rooms, training centers, and educational facilities.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/f49e7484d94b47c3a2a1896521558c5a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "186debf0",
+  "order": 109,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

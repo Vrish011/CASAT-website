@@ -1,0 +1,23 @@
+{
+  "name": "cabinet011",
+  "desc": "This 4-drawer steel filing cabinet provides secure, high-capacity storage for documents, folders, and important records. Built with a durable metal construction, smooth sliding drawers, and a locking system, it’s ideal for offices, schools, businesses, and professional workspaces .",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/282afbfcc96a4b6392e44020c93fbf93.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "3c980cb7",
+  "order": 73,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

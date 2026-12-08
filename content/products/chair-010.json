@@ -1,0 +1,25 @@
+{
+  "name": "chair_010",
+  "desc": "Comfortable congregational chair featuring cushioned seating and back support with a sturdy steel frame for dependable everyday use. Designed for churches, worship centers, assembly halls, and community spaces , offering a practical combination of comfort, durability, and functionality.",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/61757a44746a44aba2574b78a82a4e2d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "522e775c",
+  "order": 133,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

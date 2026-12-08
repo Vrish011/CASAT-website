@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_06",
+  "desc": "A practical L-shaped computer desk featuring a spacious corner work surface, integrated three-drawer storage, and a convenient pull-out keyboard tray. Its durable metal construction and efficient layout make it ideal for offices, schools, administrative areas, and professional workspaces .",
+  "cats": [
+    "workstation",
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6b4435c5a1584fdfa2f5e221292c0f6f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "19b1c33d",
+  "order": 195,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

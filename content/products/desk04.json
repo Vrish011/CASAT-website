@@ -1,0 +1,23 @@
+{
+  "name": "desk04",
+  "desc": "A durable metal teacher’s desk featuring a spacious work surface, integrated storage, and a convenient pull-out whiteboard for notes, lessons, and demonstrations. Its practical, space-efficient design makes it ideal for classrooms, training rooms, and educational environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/190b2d852d6441a4bdcc4e749b4baa67.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "65bbd970",
+  "order": 201,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

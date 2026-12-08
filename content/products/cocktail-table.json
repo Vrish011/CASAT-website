@@ -1,0 +1,45 @@
+{
+  "name": "Cocktail Table",
+  "desc": "Whether for everyday use or special occasions, our cocktail tables deliver the perfect balance of functionality, strength, and contemporary style.",
+  "cats": [
+    "restaurantbar-tables",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate",
+    "Resin / plastic"
+  ],
+  "img": [
+    "/img/a162d1cfff3344539860c7779d03cfda.webp",
+    "/img/97bb877a75ad4aba8243e0bd3244f8b8.webp",
+    "/img/2cbc1e614ccd448792fdbf841173286c.webp",
+    "/img/ea9055eb991e4caf9a4c8adad3fa833c.webp",
+    "/img/d539e587e49c41bcb561404af163508a.webp",
+    "/img/add75fa946e64d1a8374d212b59ba753.webp"
+  ],
+  "opts": [
+    {
+      "name": "Type Of Finish",
+      "choices": [
+        "Laminated",
+        "Resin",
+        "Metal top"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "10ade484",
+  "order": 5,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

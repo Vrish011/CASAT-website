@@ -1,0 +1,24 @@
+{
+  "name": "wardrobe07",
+  "desc": "Upgrade your storage with this modern steel cabinet featuring smoked-glass sliding doors , adjustable shelving, and secure locking compartments. Its durable, space-efficient design is ideal for offices, schools, healthcare facilities, and commercial storage environments .",
+  "cats": [
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/594defcb4cb3467db794c640902f74db.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8f9fe18d",
+  "order": 45,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

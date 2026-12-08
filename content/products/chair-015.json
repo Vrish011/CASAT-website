@@ -1,0 +1,36 @@
+{
+  "name": "chair_015",
+  "desc": "Modern Metal Dining Chair Collection – Stylish and durable dining chairs featuring a sturdy black steel frame with your choice of a comfortable patterned upholstered seat or an elegant wood-finish seat and backrest. Designed for everyday use, these versatile chairs are ideal for dining rooms, restaurants, cafeterias, hotels, and commercial spaces .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/8c73aa18cb204024ae3a43881dc4a32d.webp",
+    "/img/953e5c7b442b40f6b0d137e729c69a33.webp"
+  ],
+  "opts": [
+    {
+      "name": "Upholstery Type",
+      "choices": [
+        "Wooden",
+        "Fabricated"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "a17ebe82",
+  "order": 139,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "15 compartment cubby",
+  "desc": "This durable 15-compartment steel cubby storage unit provides organized, easy-access storage for personal belongings, documents, supplies, and equipment. Individual compartments with label holders make it ideal for schools, offices, workplaces, mailrooms, and commercial facilities.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5d6aa70062464678a4a78c936017082c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f09a4d6f",
+  "order": 89,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

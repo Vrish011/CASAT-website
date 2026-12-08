@@ -1,0 +1,23 @@
+{
+  "name": "shelf03",
+  "desc": "This heavy-duty black metal shelving unit offers multiple spacious shelves for organized, easy-access storage, plus a lockable bottom drawer for securing valuable items. Its sleek, durable design is ideal for offices, retail spaces, workshops, and commercial environments.",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/c259637b272b4d8a8391d919e50540de.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "107765e5",
+  "order": 50,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

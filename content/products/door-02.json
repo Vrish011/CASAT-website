@@ -1,0 +1,23 @@
+{
+  "name": "door_02",
+  "desc": "Heavy-duty double metal door designed for secure and reliable access in industrial and commercial environments. Features a durable steel construction, reinforced frame, and wide-opening double doors for convenient entry and long-lasting performance.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/714942f897cd4b00b4e287afc60e8f61.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ea1373ca",
+  "order": 174,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

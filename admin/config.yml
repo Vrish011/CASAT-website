@@ -1,0 +1,95 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://casat.com
+display_url: https://casat.com
+logo_url: /img/logo.png
+locale: en
+
+# Photos uploaded in the admin page are saved here
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: products
+    label: Products
+    label_singular: Product
+    description: "Add, edit or remove products on the website. Click Publish to put changes live (takes about a minute)."
+    folder: content/products
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}}"
+    sortable_fields: [name]
+    fields:
+      - { label: "Product name", name: name, widget: string, hint: "Name or code shown on the website, e.g. Barset007" }
+      - { label: "Description", name: desc, widget: text, hint: "One to three sentences for customers" }
+      - label: "Categories"
+        name: cats
+        widget: select
+        multiple: true
+        min: 1
+        hint: "Pick one or more. The first one is the main category. The website section (shown in brackets) is set automatically."
+        options:
+          - { label: "Desks  (Office)", value: "desks" }
+          - { label: "Workstations  (Office)", value: "workstation" }
+          - { label: "Computer tables  (Office)", value: "computer-tables" }
+          - { label: "Conference tables  (Office)", value: "conference-tables" }
+          - { label: "Chairs  (Office)", value: "chairs" }
+          - { label: "Seating  (Office)", value: "seating" }
+          - { label: "Tables  (Office)", value: "tables" }
+          - { label: "Filing cabinets  (Storage)", value: "filing-cabinets" }
+          - { label: "Cupboards  (Storage)", value: "cupboards" }
+          - { label: "Lockers  (Storage)", value: "lockers" }
+          - { label: "Shelving  (Storage)", value: "shelves" }
+          - { label: "Wardrobes  (Storage)", value: "wardrobe" }
+          - { label: "Restaurant furniture  (Restaurant & bar)", value: "restaurant-furniture" }
+          - { label: "Bar sets  (Restaurant & bar)", value: "bar-sets" }
+          - { label: "Stools  (Restaurant & bar)", value: "stools" }
+          - { label: "Bar & restaurant seating  (Restaurant & bar)", value: "restaurantbar-seating" }
+          - { label: "Bar & restaurant tables  (Restaurant & bar)", value: "restaurantbar-tables" }
+          - { label: "Bistro series  (Restaurant & bar)", value: "bistro-series" }
+          - { label: "School furniture  (School)", value: "school-furniture" }
+          - { label: "Healthcare furniture  (Healthcare)", value: "health-furniture" }
+          - { label: "Bedroom  (Home & housing)", value: "bedroom-furniture" }
+          - { label: "Housing  (Home & housing)", value: "housing-furniture" }
+          - { label: "Residential solutions  (Home & housing)", value: "residential-solutions" }
+          - { label: "Custom builds  (Custom & other)", value: "custom" }
+          - { label: "Miscellaneous  (Custom & other)", value: "miscellaneous-items" }
+      - label: "Materials"
+        name: mats
+        widget: select
+        multiple: true
+        min: 1
+        hint: "Used by the material filter on the Shop page"
+        options:
+          - "Metal / steel"
+          - "Wood"
+          - "Upholstered"
+          - "Glass"
+          - "Laminate"
+          - "Resin / plastic"
+      - label: "Photos"
+        name: img
+        widget: list
+        min: 1
+        hint: "The first photo is the main one. JPG or PNG, ideally on a plain white background."
+        field: { label: "Photo", name: src, widget: image, choose_url: false }
+      - label: "Customer options"
+        name: opts
+        widget: list
+        required: false
+        hint: "Only if customers can choose a variation, e.g. Finish: Laminated, Resin, Metal top"
+        summary: "{{fields.name}}"
+        fields:
+          - { label: "Option name", name: name, widget: string, hint: "e.g. Finish, Colour, Size" }
+          - { label: "Choices", name: choices, widget: list, hint: "Separate choices with commas, e.g. Black, Red, Orange" }
+      - { label: "In stock", name: stock, widget: boolean, default: true }
+      - { label: "id", name: id, widget: hidden, required: false }
+      - { label: "order", name: order, widget: hidden, required: false }
+      - { label: "sectors", name: sectors, widget: hidden, required: false }
+      - { label: "fill", name: fill, widget: hidden, required: false }

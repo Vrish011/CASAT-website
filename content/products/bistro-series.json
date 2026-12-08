@@ -1,0 +1,34 @@
+{
+  "name": "BISTRO SERIES",
+  "desc": "Create the perfect café, patio, or dining space with our Bistro Collection. Expertly crafted for durability, comfort, and timeless style, each piece combines sturdy steel construction with elegant finishes to deliver lasting performance and modern appeal for both residential and commercial settings.",
+  "cats": [
+    "bistro-series",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/edbb870a77b84429b65195cc5a531715.webp",
+    "/img/16f359c181ae4891befb20aacff300ed.webp",
+    "/img/31ad99aa414847849e03a714fd47d394.webp",
+    "/img/757d39650a6e4add90ed356edcc8ac5e.webp",
+    "/img/dcae36ed578f473d84e56515a28e944b.webp",
+    "/img/82586457f44c47cb9c2e7fce467db2ad.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "725bb9e0",
+  "order": 15,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

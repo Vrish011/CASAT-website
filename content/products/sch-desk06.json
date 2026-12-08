@@ -1,0 +1,24 @@
+{
+  "name": "sch_desk06",
+  "desc": "Versatile mobile flip-top training table featuring a durable wood-grain work surface, integrated cable grommets, and a sturdy steel frame with smooth-rolling casters. The space-saving folding design allows multiple tables to nest together for compact storage, making it ideal for classrooms, training rooms, and conference spaces.",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/49bca5cdb8484bdb86668b4c518ea491.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5c406234",
+  "order": 101,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

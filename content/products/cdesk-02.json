@@ -1,0 +1,24 @@
+{
+  "name": "cdesk_02",
+  "desc": "Computer Workstation Desk with Storage Hutch – A practical, space-saving workstation featuring a spacious work surface, pull-out keyboard tray, overhead glass-door storage cabinet, and durable steel frame . Ideal for offices, computer labs, schools, libraries, and training facilities .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/08f6b102c6c84adeaf918d33d3f8b2ea.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d146b8a0",
+  "order": 144,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

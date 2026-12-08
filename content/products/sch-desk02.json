@@ -1,0 +1,26 @@
+{
+  "name": "sch_desk02",
+  "desc": "This durable student desk with wood-finish top combines a sturdy steel frame with a spacious, easy-to-clean work surface. The built-in under-desk storage compartment keeps books and school supplies within easy reach, making it ideal for classrooms, training rooms, and educational facilities .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/76173f33085a4acb935da1f1a18ea2d6.webp",
+    "/img/e55a8c45cec1451f95de5e20dff035f0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a8d4d057",
+  "order": 92,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

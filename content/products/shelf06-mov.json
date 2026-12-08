@@ -1,0 +1,25 @@
+{
+  "name": "shelf06 mov",
+  "desc": "This high-density mobile shelving system maximizes storage capacity while minimizing floor space, featuring smooth handwheel operation and secure, organized compartments. Ideal for offices, archives, libraries, and records storage , it provides a durable and space-efficient solution for high-volume filing.",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [],
+  "img": [
+    "/img/b4c6eaf97a7b4faeac78590b7787be0c.webp",
+    "/img/a3989208fcb04ef4b90654f48cfe0d08.webp",
+    "/img/4af79e556c4043999cc6c7b321817898.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4b380c53",
+  "order": 53,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false,
+    true
+  ]
+}

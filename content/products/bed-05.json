@@ -1,0 +1,24 @@
+{
+  "name": "bed_05",
+  "desc": "Built for strength and everyday reliability, this durable metal single bed features a sturdy frame and supportive slatted base for lasting comfort. Its clean, space-efficient design makes it ideal for bedrooms, dormitories, hostels, staff housing, and institutional facilities .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6a27e0b17f0245c595e5f1142bd2eaca.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8e188245",
+  "order": 160,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

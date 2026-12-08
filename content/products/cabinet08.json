@@ -1,0 +1,23 @@
+{
+  "name": "cabinet08",
+  "desc": "This heavy-duty steel drawer cabinet provides versatile, secure storage with multiple drawer sizes for organizing tools, equipment, documents, and supplies. Featuring smooth-gliding drawers, durable steel construction, and a locking system, it’s ideal for workshops, industrial facilities, offices, and commercial storage areas .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/d3d08a75f61a47498641d0eb659496c1.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "ab460d6f",
+  "order": 69,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

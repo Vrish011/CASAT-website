@@ -1,0 +1,23 @@
+{
+  "name": "shelf04",
+  "desc": "This durable 3-shelf metal bookcase provides spacious, organized storage for books, binders, catalogs, and office materials. Its clean, professional design makes it ideal for offices, schools, libraries, and commercial workspaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/77e41bb88a3448d8a7174865ee0733ce.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b3773732",
+  "order": 51,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

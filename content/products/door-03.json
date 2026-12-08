@@ -1,0 +1,33 @@
+{
+  "name": "door_03",
+  "desc": "Heavy-duty steel security door designed with reinforced framing for added strength and durability. Its robust construction makes it ideal for industrial, commercial, and high-security applications.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/9abb7d3d3d54475885bfa98a6da6f350.webp",
+    "/img/c6335701a0a34608866350fb186b8fa4.webp"
+  ],
+  "opts": [
+    {
+      "name": "Door Number",
+      "choices": [
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "c4b04d43",
+  "order": 176,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

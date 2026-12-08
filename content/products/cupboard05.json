@@ -1,0 +1,26 @@
+{
+  "name": "cupboard05",
+  "desc": "Keep your space organized with this durable steel storage cabinet , featuring glass-front display doors, spacious shelving, a secure drawer, and a lockable lower compartment. Its versatile design provides secure, high-capacity storage for offices, schools, healthcare facilities, and commercial environments .",
+  "cats": [
+    "cupboards",
+    "bedroom-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/4cc8a1e9c502458bb4a59d184fa4c0fc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "00d57de8",
+  "order": 43,
+  "sectors": [
+    "Storage",
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "cabinet06",
+  "desc": "This steel flat file storage cabinet features spacious shallow drawers designed for organized storage of blueprints, architectural plans, drawings, maps, and oversized documents . Its durable steel construction, secure locking system, and optional raised stand make it ideal for offices, engineering firms, schools, and design studios .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5100b664d1764c1d813b9885e62b30ee.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "32d42484",
+  "order": 67,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    true
+  ]
+}

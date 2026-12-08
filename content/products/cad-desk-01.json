@@ -1,0 +1,23 @@
+{
+  "name": "cad_desk_01",
+  "desc": "CAD Drafting & Technical Workstation – A heavy-duty workstation featuring a spacious work surface, raised equipment shelf, secure lockable storage cabinet, and durable steel construction . Ideal for CAD labs, engineering offices, technical classrooms, design studios, and training facilities .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ec973bdba5af4fe6b101a4390fd52138.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "48a9bcb9",
+  "order": 145,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

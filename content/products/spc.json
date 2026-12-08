@@ -1,0 +1,30 @@
+{
+  "name": "SPC",
+  "desc": "A contemporary desk featuring a pedestal-to-floor design and a stylish curved laminated work surface. Designed to provide a clean, modern appearance with durable construction for professional office environments. Contemporary Line Options: Pedestals are available in fixed, freestanding, or mobile configurations . Tops can be laminated or epoxy-coated , with granite, marble, and other patterned finishes also available. Contact us for pricing on specialty finishes. Available in various sizes.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate"
+  ],
+  "img": [
+    "/img/64028b7c4c1542a389c407cc6fd2d93d.webp",
+    "/img/4486264cdfab497f8dda8857e6cd7259.webp",
+    "/img/bc43239d35424d0190fed5e62cd10de4.webp",
+    "/img/397f08bafe40448e9c50b4f413294983.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1ebca440",
+  "order": 200,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mobile Kardex",
+  "desc": "This mobile steel tool cabinet provides secure, organized storage with multiple smooth-gliding drawers and a spacious lower compartment for tools, equipment, and supplies. Built with durable steel construction, locking storage, and heavy-duty caster wheels, it’s ideal for workshops, garages, factories, and industrial environments .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/1b5ebd70942c448fbb86f563076404e3.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a054af1b",
+  "order": 68,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "medicalbed_03",
+  "desc": "Medical Examination Beds – Durable, professional examination beds featuring comfortable padded surfaces, adjustable backrests, sturdy steel frames, and convenient integrated storage options . Designed for reliable everyday use in hospitals, clinics, medical offices, examination rooms, and healthcare facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/81b261cd57b1429d9caff8e4b0000d56.webp",
+    "/img/b189840a5aac4040b4ae89399f120724.webp"
+  ],
+  "opts": [
+    {
+      "name": "Bed Feature",
+      "choices": [
+        "Small cabinet",
+        "Shelf"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "e2c525c0",
+  "order": 118,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

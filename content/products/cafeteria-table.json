@@ -1,0 +1,27 @@
+{
+  "name": "cafeteria table",
+  "desc": "These durable cafeteria and institutional table systems combine spacious work or dining surfaces with integrated seating for efficient use of space. Built with sturdy metal frames and easy-to-clean surfaces, they are ideal for schools, workplaces, cafeterias, and other high-traffic environments .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/59347a228dc64256ae5e9d226035726b.webp",
+    "/img/22dbebb8024741d2a3547e2c384adb9a.webp",
+    "/img/c0bdfbaa579849d6b85d961b6895c388.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e7a95d9c",
+  "order": 177,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

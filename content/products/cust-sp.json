@@ -1,0 +1,23 @@
+{
+  "name": "CUST-SP",
+  "desc": "A versatile metal workstation with integrated storage and overhead hutch , providing ample space for supplies, documents, and everyday work essentials. Its durable steel construction, built-in drawers, secure cupboard, and shelving make it ideal for offices, workshops, schools, and industrial environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a34a067c48b643e7a076aa48c8d12179.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "1322e35e",
+  "order": 188,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

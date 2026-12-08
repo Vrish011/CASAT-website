@@ -1,0 +1,31 @@
+{
+  "name": "Customized Ambulance Interior",
+  "desc": "A customized ambulance service panel van designed for efficient organization, accessibility, and emergency operations. The interior features a fold-down partition, customized gas-cylinder storage cabinet, built-in shelving, and bench seating with under-storage for a practical and professional medical transport solution.",
+  "cats": [
+    "miscellaneous-items",
+    "health-furniture"
+  ],
+  "mats": [],
+  "img": [
+    "/img/amb4.webp",
+    "/img/amb2.webp",
+    "/img/amb5.webp",
+    "/img/amb1.webp",
+    "/img/amb3.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "061c4570",
+  "order": 219,
+  "sectors": [
+    "Healthcare",
+    "Custom & other"
+  ],
+  "fill": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

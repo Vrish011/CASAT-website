@@ -1,0 +1,24 @@
+{
+  "name": "bed_03",
+  "desc": "Maximize flexibility with this convertible metal double-decker bed , designed to easily separate into two individual twin beds whenever your space or sleeping needs change. Its sturdy, space-saving design makes it ideal for bedrooms, dormitories, hostels, staff housing, and shared accommodations .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ecbc13809ec943b7a154a62f38498cc1.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d27fc024",
+  "order": 158,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

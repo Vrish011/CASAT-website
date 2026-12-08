@@ -1,0 +1,25 @@
+{
+  "name": "chair_07",
+  "desc": "This padded steel chair combines a comfortable upholstered seat and backrest with a strong, durable metal frame for reliable everyday use. Its clean, versatile design makes it ideal for offices, waiting areas, schools, meeting rooms, and institutional facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/b25d7e4275c84ee3a21d7ee0ad3affa1.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5718007d",
+  "order": 130,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

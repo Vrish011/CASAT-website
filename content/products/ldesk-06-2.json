@@ -1,0 +1,23 @@
+{
+  "name": "Ldesk_06",
+  "desc": "A versatile L-shaped workstation designed with a spacious work surface, integrated three-drawer storage, and a convenient pull-out keyboard tray. Its durable construction and practical layout provide an organized, efficient workspace for offices, schools, and professional environments.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4af3a0d04b514ac5ad074e9941024c01.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2b392aa6",
+  "order": 207,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

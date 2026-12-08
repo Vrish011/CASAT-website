@@ -1,0 +1,23 @@
+{
+  "name": "cupbaord002",
+  "desc": "Tall Steel Shelving Cabinet – A durable, space-efficient metal storage cabinet featuring multiple adjustable shelves for organized and flexible storage. Ideal for offices, schools, healthcare facilities, workshops, warehouses, and commercial environments where secure, dependable storage is essential.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/aa64ea28e24a4d41bb521e1a1192e22b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "53c1916d",
+  "order": 36,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

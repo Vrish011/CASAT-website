@@ -1,0 +1,25 @@
+{
+  "name": "sch_chair01",
+  "desc": "This durable all-metal student chair features a sturdy steel frame with a supportive backrest and integrated footrest for added comfort. Designed for long-lasting everyday use, it is ideal for classrooms, laboratories, training rooms, and educational facilities .",
+  "cats": [
+    "school-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/a80d051faeae41d7a2e0b9137de4a7ad.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2cbecc05",
+  "order": 95,
+  "sectors": [
+    "School",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

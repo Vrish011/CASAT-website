@@ -1,0 +1,24 @@
+{
+  "name": "bed_06",
+  "desc": "Maximize your space with this all-in-one metal loft bed , featuring an integrated study desk, shelving, storage drawers, wardrobe, and convenient ladder. Its smart, space-saving design is ideal for bedrooms, dormitories, student housing, and compact living spaces .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ebb6ce13c9b34b1b83f006d784444348.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "344dd1c1",
+  "order": 161,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

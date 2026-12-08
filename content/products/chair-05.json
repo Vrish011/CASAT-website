@@ -1,0 +1,25 @@
+{
+  "name": "chair_05",
+  "desc": "Padded Steel Chair – A durable and comfortable seating option featuring a cushioned black seat and backrest supported by a sturdy powder-coated steel frame. Its simple, versatile design makes it ideal for offices, waiting areas, schools, conference rooms, and institutional facilities .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/dce5b4ca0d374ea18026b4d9da0c7d82.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d42e6e1f",
+  "order": 128,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

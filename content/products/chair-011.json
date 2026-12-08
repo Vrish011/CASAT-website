@@ -1,0 +1,25 @@
+{
+  "name": "Chair_011",
+  "desc": "Durable padded steel chair featuring a comfortable cushioned seat and backrest supported by a sturdy black metal frame. Its simple, versatile design makes it ideal for schools, offices, waiting areas, meeting rooms, and commercial spaces .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/44678f8f2ca640a893a9c4fd26fcc495.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2f364535",
+  "order": 134,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

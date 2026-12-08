@@ -1,0 +1,23 @@
+{
+  "name": "Industrial Workstation",
+  "desc": "A durable industrial workstation featuring a spacious work surface with integrated drawers, cabinet storage, and shelving for efficient organization. Its heavy-duty construction and mobile design make it ideal for workshops, manufacturing facilities, laboratories, and maintenance areas .",
+  "cats": [
+    "miscellaneous-items",
+    "tables"
+  ],
+  "mats": [],
+  "img": [
+    "/img/491b72a93dcd43cd8504622fd8c26398.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "cb2684da",
+  "order": 227,
+  "sectors": [
+    "Custom & other",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

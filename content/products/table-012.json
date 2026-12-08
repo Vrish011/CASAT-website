@@ -1,0 +1,23 @@
+{
+  "name": "table_012",
+  "desc": "A durable metal work table featuring a spacious work surface and two convenient pull-out drawers for organized storage. Its sturdy reinforced frame makes it ideal for workshops, laboratories, schools, and industrial workspaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/be3442ca40e247548927eb30082c2a5d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e83d4ae3",
+  "order": 240,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

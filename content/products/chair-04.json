@@ -1,0 +1,29 @@
+{
+  "name": "chair_04",
+  "desc": "Upholstered Steel Banquet Chair – A comfortable and durable seating solution featuring a cushioned patterned seat and backrest supported by a sturdy black steel frame. Ideal for banquet halls, conference rooms, dining areas, event spaces, waiting rooms, and multipurpose facilities .",
+  "cats": [
+    "chairs",
+    "bedroom-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/572fa832f70340c7bb97322a1b2d572a.webp",
+    "/img/f9dfeab192b6490a8039c02d58b17011.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e5add481",
+  "order": 125,
+  "sectors": [
+    "Office",
+    "Home & housing"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

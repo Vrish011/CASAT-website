@@ -1,0 +1,23 @@
+{
+  "name": "compdesk",
+  "desc": "A durable computer workstation table designed to securely support desktop PCs and related equipment. Its sturdy metal frame and spacious surface provide a reliable setup for computer labs, offices, schools, and training facilities .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5e7f4a07edcf40bb884d37eac956b8fa.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "bc6b4b0f",
+  "order": 210,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

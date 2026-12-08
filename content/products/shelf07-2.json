@@ -1,0 +1,23 @@
+{
+  "name": "shelf07",
+  "desc": "This versatile metal shelving unit with side file pockets provides ample open storage while keeping documents, folders, and frequently used materials within easy reach. Its durable, space-efficient design is ideal for offices, libraries, schools, and commercial storage areas .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/e70e08feb60a4cf39531903d2d28fde0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2bb56e1c",
+  "order": 55,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

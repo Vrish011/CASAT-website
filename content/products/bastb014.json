@@ -1,0 +1,28 @@
+{
+  "name": "BASTB014",
+  "desc": "Enjoy the perfect blend of comfort, durability, and style with our premium padded bar stool, built with a strong steel frame for long-lasting performance. Ideal for bars, cafés, restaurants, and home counters, it adds a sleek, modern touch to any space.",
+  "cats": [
+    "restaurantbar-seating",
+    "stools",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/648be22a95dd4d5688af19d3d44424b1.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "87f40275",
+  "order": 21,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

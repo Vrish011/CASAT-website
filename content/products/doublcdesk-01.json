@@ -1,0 +1,23 @@
+{
+  "name": "doublcdesk_01",
+  "desc": "Double Computer Workstation Desk – A space-efficient two-person computer desk featuring individual work areas, privacy dividers, pull-out keyboard trays, and built-in cable management. Its sturdy steel construction makes it ideal for computer labs, schools, libraries, training centers, and offices .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5932efac4cd14e7dbab403cbe65df5a7.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "44e8774d",
+  "order": 149,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

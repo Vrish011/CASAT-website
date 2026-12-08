@@ -1,0 +1,23 @@
+{
+  "name": "desk02",
+  "desc": "A simple and durable freestanding metal desk featuring a spacious work surface and sturdy steel construction for reliable everyday use. Its clean, versatile design makes it ideal for offices, schools, institutions, workshops, and commercial environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/515336ab583048c89caa071bd620c1bc.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "531ce48b",
+  "order": 198,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

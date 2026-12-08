@@ -1,0 +1,24 @@
+{
+  "name": "water storage cabinet",
+  "desc": "This durable steel water storage cabinet provides organized storage for multiple large water bottles while maximizing vertical space. Featuring dedicated bottle compartments and a glass-front upper cabinet with adjustable shelving , it offers a practical all-in-one storage solution for offices, schools, and commercial facilities.",
+  "cats": [
+    "cupboards"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/46940ca47d26409f89ef568fca45a07e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "5189d1d2",
+  "order": 88,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

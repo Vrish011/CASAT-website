@@ -1,0 +1,23 @@
+{
+  "name": "SC-CUST03",
+  "desc": "Heavy-Duty Metal Storage Cabinet – Keep your workspace organized with this durable steel storage cabinet, featuring multiple spacious compartments for efficient sorting and easy access. Its secure double-door design makes it ideal for offices, schools, warehouses, workshops, and industrial storage.",
+  "cats": [
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/8864902f287a4de08127b3b0ccf0fd64.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "142e3302",
+  "order": 32,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

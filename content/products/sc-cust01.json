@@ -1,0 +1,24 @@
+{
+  "name": "SC-CUST01",
+  "desc": "Keep your workspace organized with this durable metal storage cabinet with glass doors , designed for secure and efficient storage in offices, schools, medical facilities, workshops, and commercial spaces. The glass-front design allows for easy visibility of stored items, while spacious shelving and a secure locking handle provide practical, professional storage.",
+  "cats": [
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Glass"
+  ],
+  "img": [
+    "/img/ae7b553a4e9246029017b5d0a0998fa0.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a71aa6c6",
+  "order": 30,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

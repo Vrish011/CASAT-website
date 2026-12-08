@@ -1,0 +1,24 @@
+{
+  "name": "chair_018",
+  "desc": "Durable all-metal chair featuring a seamless steel seat and backrest with a sturdy reinforced frame for dependable everyday use. Its simple, low-maintenance design makes it ideal for schools, cafeterias, training facilities, waiting areas, and institutional environments .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/e8f7dbef151b483cbbcdeec574c26008.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "cc3b50a5",
+  "order": 141,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

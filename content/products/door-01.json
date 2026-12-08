@@ -1,0 +1,23 @@
+{
+  "name": "door_01",
+  "desc": "Heavy-duty mobile metal door display trolley designed to securely hold and transport full-size doors. Features a durable steel frame, protective security bars, and caster wheels for easy movement and convenient product display.",
+  "cats": [
+    "miscellaneous-items"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/d3de63ed8cdc4b089bb4c85fef75bb7e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0b129b13",
+  "order": 173,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

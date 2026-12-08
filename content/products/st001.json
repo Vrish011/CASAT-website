@@ -1,0 +1,39 @@
+{
+  "name": "ST001",
+  "desc": "Complete your space with this sleek bar stool, featuring a plush cushioned seat and a durable steel frame for lasting comfort and stability. Perfect for home bars, cafés, restaurants, and entertainment areas with a modern touch.",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/5dd416806c1546a4a73dff59b121c8d4.webp",
+    "/img/fff80eed03fd4f48b631562460287a20.webp"
+  ],
+  "opts": [
+    {
+      "name": "Seat Type",
+      "choices": [
+        "Wooden",
+        "Padded"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "ce90597b",
+  "order": 14,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false,
+    false
+  ]
+}

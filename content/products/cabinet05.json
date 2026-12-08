@@ -1,0 +1,23 @@
+{
+  "name": "cabinet05",
+  "desc": "This fireproof filing cabinet provides secure, heavy-duty storage for important documents and records, helping protect valuable files from fire and unauthorized access. Featuring spacious drawers, durable steel construction, and a secure combination locking system, it’s ideal for offices, businesses, institutions, and records storage .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/886e4c6c8abf48f186843e2f99b950ed.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "3bae1202",
+  "order": 65,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    true
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "custom desk",
+  "desc": "A spacious executive conference desk featuring a durable wood-finish surface, integrated drawer storage, and an extended rounded meeting area. Its sturdy construction combines personal workspace, storage, and collaborative meeting space in one professional design.",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/38f7460d8ee14643b26357707edaf63f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "3ea4131e",
+  "order": 209,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

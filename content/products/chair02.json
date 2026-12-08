@@ -1,0 +1,26 @@
+{
+  "name": "chair02",
+  "desc": "Padded Chair with Fold-Down Writing Tablet – A versatile cushioned chair featuring a sturdy steel frame and an integrated fold-down wood-finish writing surface for added convenience. Ideal for classrooms, training rooms, lecture halls, conference facilities, and multipurpose spaces .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel",
+    "Upholstered"
+  ],
+  "img": [
+    "/img/f2ce51d8446f4b1b9068ac44ff381828.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "81fb4726",
+  "order": 122,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

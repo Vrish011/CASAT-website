@@ -1,0 +1,17 @@
+{
+  "name": "House Tour",
+  "desc": "Take a tour of this beautifully designed two-storey home , featuring a modern exterior, functional living spaces, and a comfortable layout designed for everyday living. 🏡 Step inside and explore the quality craftsmanship, thoughtful details, and practical design that bring this home together.",
+  "cats": [
+    "residential-solutions"
+  ],
+  "mats": [],
+  "img": [],
+  "opts": [],
+  "stock": false,
+  "id": "ff9f9b99",
+  "order": 215,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": []
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_04",
+  "desc": "A professional L-shaped reception workstation featuring a raised transaction counter, spacious work surface, integrated drawer storage, and open shelving for convenient organization. Its durable, space-efficient design makes it ideal for reception areas, offices, administrative spaces, and customer service environments .",
+  "cats": [
+    "workstation",
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2bf6a548bafb4f19b395effb1c5e1589.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2e5efadf",
+  "order": 193,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "CUST-DP",
+  "desc": "A compact single-pedestal metal desk featuring three convenient storage drawers and a secure locking system for added organization and security. Its durable steel construction and space-efficient design make it ideal for offices, schools, institutions, and commercial workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0754d315ec59453383347951663c636f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "e03948a1",
+  "order": 187,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "cabinet04",
+  "desc": "Our metal filing cabinet collection provides durable and secure storage solutions designed to keep documents and office materials organized and easily accessible. Available in various drawer and compartment configurations, these cabinets are ideal for offices, schools, institutions, and commercial environments .",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5be2db390f4248f3aeac65fc1f062140.webp",
+    "/img/4f0975c238164a57ae3dc06b14ed837b.webp",
+    "/img/7d9606ab83994655bdcb1f6a8ba41960.webp",
+    "/img/e4b04a3b61b84c239d7fe4f54ebf2a36.webp",
+    "/img/ae81d85c30c847609c5f258f3c6311e1.webp",
+    "/img/4b681b1554f74fadb71d1493587fdca5.webp"
+  ],
+  "opts": [
+    {
+      "name": "Draw count",
+      "choices": [
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "f96ef186",
+  "order": 64,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

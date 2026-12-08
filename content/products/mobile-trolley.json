@@ -1,0 +1,23 @@
+{
+  "name": "mobile trolley",
+  "desc": "Versatile mobile library book trolley featuring durable steel construction, three spacious storage levels, and angled shelves to keep books and materials securely organized. Smooth-rolling swivel casters and integrated handles make it ideal for libraries, schools, offices, and educational facilities.",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/964fdad2659b4ece895987fa7ee2010a.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "7328d437",
+  "order": 110,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

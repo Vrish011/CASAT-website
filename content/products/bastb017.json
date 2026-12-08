@@ -1,0 +1,26 @@
+{
+  "name": "BASTB017",
+  "desc": "Enjoy meals in comfort with this all-in-one dining chair, featuring a spacious laminate table, built-in cup holder, and sturdy steel frame. Perfect for home bars, breakfast nooks, patios, or casual dining spaces where style meets everyday convenience.",
+  "cats": [
+    "restaurantbar-seating",
+    "stools",
+    "restaurant-furniture"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate"
+  ],
+  "img": [
+    "/img/6da771a7006940cd8972b8f8b2aab68c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a96ed40c",
+  "order": 23,
+  "sectors": [
+    "Restaurant & bar"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "table_010",
+  "desc": "A modern round table featuring a durable laminated top supported by a sturdy central pedestal and reinforced metal base. Its spacious, practical design is ideal for meeting rooms, cafeterias, offices, schools, and collaborative spaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel",
+    "Laminate"
+  ],
+  "img": [
+    "/img/e626810eb41e4b0aa856ced597b5991f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a140d706",
+  "order": 238,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

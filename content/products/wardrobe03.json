@@ -1,0 +1,23 @@
+{
+  "name": "wardrobe03",
+  "desc": "Steel Wardrobe Cabinet with Drawers – A durable, space-efficient metal wardrobe featuring a spacious hanging compartment and two convenient lower drawers for organized storage. Its versatile design is ideal for offices, schools, staff rooms, dormitories, healthcare facilities, and industrial workplaces .",
+  "cats": [
+    "wardrobe"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/ee4b15d2df71433e92771ada054edef3.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "8f08c21f",
+  "order": 35,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

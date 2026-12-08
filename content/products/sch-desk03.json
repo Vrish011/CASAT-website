@@ -1,0 +1,23 @@
+{
+  "name": "sch_desk03",
+  "desc": "This durable all-metal office desk features a spacious work surface and two integrated storage drawers for keeping documents and everyday essentials organized. Its sturdy steel construction and practical design make it ideal for offices, schools, workshops, and institutional workspaces .",
+  "cats": [
+    "school-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4705a781c238476aaea691ff36c98281.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "474767eb",
+  "order": 93,
+  "sectors": [
+    "School"
+  ],
+  "fill": [
+    false
+  ]
+}

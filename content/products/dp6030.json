@@ -1,0 +1,36 @@
+{
+  "name": "DP6030",
+  "desc": "A durable double-pedestal desk with an all-metal top , designed to provide a spacious work surface and convenient built-in storage. Its sturdy steel construction and multiple drawers make it ideal for offices, schools, industrial facilities, and other professional work environments .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/55ea252f509a4266847de96990d0128c.webp",
+    "/img/2810f328e238434693b7ec21b375b08c.webp",
+    "/img/dcce6b17b098492285c240d10b880a44.webp"
+  ],
+  "opts": [
+    {
+      "name": "Desk Dimensions",
+      "choices": [
+        "60x30",
+        "60x30 customized",
+        "66x30 with keyboard tray"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "033d08ea",
+  "order": 184,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

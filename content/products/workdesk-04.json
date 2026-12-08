@@ -1,0 +1,29 @@
+{
+  "name": "workdesk_04",
+  "desc": "Our industrial workstation collection provides durable, spacious work surfaces with integrated drawers, cabinets, shelving, and mobile storage options for efficient organization. Built for demanding environments, these versatile workstations are ideal for workshops, laboratories, manufacturing facilities, maintenance areas, and technical workspaces .",
+  "cats": [
+    "miscellaneous-items",
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/78efccd026bb40f287cbc03ca89ab411.webp",
+    "/img/887338dcce8c47328015da5342199ae8.webp",
+    "/img/491b72a93dcd43cd8504622fd8c26398.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a6659734",
+  "order": 226,
+  "sectors": [
+    "Custom & other",
+    "Office"
+  ],
+  "fill": [
+    false,
+    false,
+    false
+  ]
+}

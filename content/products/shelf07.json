@@ -1,0 +1,23 @@
+{
+  "name": "shelf07",
+  "desc": "This durable metal shelving unit with integrated worktop combines convenient storage with a practical work surface. Its spacious open shelves and sturdy steel construction make it ideal for offices, workshops, laboratories, and commercial workspaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2e9ee9d203e446809e4e40810662e8d2.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0ca633df",
+  "order": 54,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

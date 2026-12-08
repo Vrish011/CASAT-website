@@ -1,0 +1,23 @@
+{
+  "name": "first aid",
+  "desc": "Lockable Steel First Aid Cabinet – A durable wall-mounted metal cabinet designed for the organized and secure storage of first aid supplies and emergency medical essentials . Its clearly marked design and locking system make it ideal for workplaces, schools, factories, clinics, and commercial facilities .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/981cdf6483af4d0bbad0ebfb9a2476ad.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "04685706",
+  "order": 115,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

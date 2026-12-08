@@ -1,0 +1,23 @@
+{
+  "name": "overhead table",
+  "desc": "Adjustable Overbed Table – A practical mobile bedside table featuring a spacious work surface, adjustable height, sturdy steel frame, and smooth-rolling casters for easy positioning. Ideal for hospitals, clinics, nursing homes, rehabilitation centers, and home healthcare environments .",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/937d4d306c0747efb9451423df219246.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "152dbee9",
+  "order": 119,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

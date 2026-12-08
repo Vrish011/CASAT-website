@@ -1,0 +1,25 @@
+{
+  "name": "custom_cabinet",
+  "desc": "Wall-Mounted Medical Storage Cabinet – A durable steel medical cabinet featuring multiple interior shelves, a mirrored front door, and convenient open lower storage for organized access to essential supplies. Ideal for hospitals, clinics, examination rooms, laboratories, and healthcare facilities .",
+  "cats": [
+    "health-furniture",
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/0cb507f6bef0470c84e7762e6dc832d9.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b2469064",
+  "order": 113,
+  "sectors": [
+    "Healthcare",
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

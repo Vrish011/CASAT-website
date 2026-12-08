@@ -1,0 +1,23 @@
+{
+  "name": "custdesk_01",
+  "desc": "Heavy-Duty Steel Computer Desk – A sleek, durable workstation featuring a spacious work surface, reinforced steel frame, and full-width modesty panel for added privacy and stability. Ideal for offices, computer labs, schools, training facilities, and commercial workspaces .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/cb8f27b554e2440f9c74eb3e459fa482.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "414d74e8",
+  "order": 148,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

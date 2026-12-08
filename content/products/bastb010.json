@@ -1,0 +1,27 @@
+{
+  "name": "BASTB010",
+  "desc": "Experience personalized comfort with our Height Adjustable Swivel Chair, designed to adapt effortlessly to your seating needs. Featuring smooth 360° rotation and a sturdy steel frame, it's the perfect blend of comfort, durability, and modern style.",
+  "cats": [
+    "stools",
+    "restaurantbar-seating",
+    "restaurant-furniture",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4e3297ac3dea4d9cb1061c732ef57188.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "26492d6c",
+  "order": 18,
+  "sectors": [
+    "Restaurant & bar",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

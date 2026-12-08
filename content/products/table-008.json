@@ -1,0 +1,23 @@
+{
+  "name": "table_008",
+  "desc": "A durable T-braced work table featuring a spacious surface and reinforced metal frame for added strength and stability. Its practical design makes it ideal for workshops, laboratories, schools, drafting areas, and industrial workspaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/bbe8b09a4fe04b0aa63c4c6764c44f6d.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "2107d932",
+  "order": 236,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

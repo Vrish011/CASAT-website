@@ -1,0 +1,27 @@
+{
+  "name": "sch_chair08",
+  "desc": "Classic all-wood stool crafted with a sturdy solid-wood frame and a smooth, polished natural finish. Reinforced footrest supports provide added stability and comfort, making it ideal for classrooms, laboratories, workshops, and multipurpose spaces.",
+  "cats": [
+    "school-furniture",
+    "stools",
+    "seating"
+  ],
+  "mats": [
+    "Wood"
+  ],
+  "img": [
+    "/img/1f935006be174bb48414f850236bbda2.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "44a1f33d",
+  "order": 106,
+  "sectors": [
+    "Restaurant & bar",
+    "School",
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

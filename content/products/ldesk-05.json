@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_05",
+  "desc": "A modern L-shaped partition workstation featuring privacy panels, a spacious corner work surface, integrated drawer storage, and a convenient keyboard tray. Its durable, space-efficient design is ideal for offices, administrative areas, schools, and professional work environments . Dimensions: 72x72x24x29H",
+  "cats": [
+    "workstation",
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/5312012e0a4148aa904136a41954e0a7.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "0433b14a",
+  "order": 194,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

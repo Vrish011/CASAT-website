@@ -1,0 +1,24 @@
+{
+  "name": "cdesk_03",
+  "desc": "Computer Workstation Desk with Hutch & CPU Shelf – A space-efficient workstation featuring a spacious wood-finish desktop, open storage hutch, pull-out keyboard tray, and dedicated lower CPU shelf . Its durable steel frame makes it ideal for computer labs, schools, offices, libraries, and training facilities .",
+  "cats": [
+    "computer-tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/2615aa2cf16c4b35aa93288af2cb91f6.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "d43101aa",
+  "order": 146,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

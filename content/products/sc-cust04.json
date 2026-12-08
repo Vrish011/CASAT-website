@@ -1,0 +1,23 @@
+{
+  "name": "SC-CUST04",
+  "desc": "Mobile Steel Storage Cabinet – A versatile heavy-duty metal cabinet featuring multiple shelving compartments and smooth-rolling caster wheels for convenient, organized storage wherever you need it. Ideal for offices, schools, workshops, warehouses, healthcare facilities, and industrial environments , combining mobility, durability, and efficient use of space.",
+  "cats": [
+    "custom"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/946043f15d27423c9565367b75c3ec73.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "55d2e978",
+  "order": 38,
+  "sectors": [
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

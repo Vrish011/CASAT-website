@@ -1,0 +1,24 @@
+{
+  "name": "bed_04",
+  "desc": "Maximize sleeping space with this durable twin-over-full metal bunk bed , featuring a spacious lower bed, secure upper guardrail, and integrated ladder. Its sturdy, space-saving design is ideal for bedrooms, dormitories, hostels, staff housing, and shared accommodations .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/928b6cde43764b19af9479e1d39aba60.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "01cce302",
+  "order": 159,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    false
+  ]
+}

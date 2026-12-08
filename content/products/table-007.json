@@ -1,0 +1,23 @@
+{
+  "name": "table_007",
+  "desc": "A modern partition workstation featuring a spacious work surface, integrated privacy panels, and built-in cable management for a clean and organized setup. Its durable metal construction makes it ideal for offices, schools, computer labs, and professional workspaces .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/4f94e79d973244afb3c2d770cd662e4f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "95c40be3",
+  "order": 235,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

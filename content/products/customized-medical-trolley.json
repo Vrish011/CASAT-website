@@ -1,0 +1,23 @@
+{
+  "name": "Customized Medical Trolley",
+  "desc": "A durable mobile medical workstation designed with multiple lockable drawers, storage compartments, and convenient pull-out work surfaces for efficient organization. Its sturdy construction and caster wheels make it ideal for hospitals, clinics, laboratories, and other healthcare environments",
+  "cats": [
+    "health-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/571fb4210a394b4aa4b5abe00ce3f5d8.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "241fb1cf",
+  "order": 217,
+  "sectors": [
+    "Healthcare"
+  ],
+  "fill": [
+    false
+  ]
+}

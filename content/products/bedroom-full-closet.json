@@ -1,0 +1,24 @@
+{
+  "name": "bedroom full closet",
+  "desc": "Maximize storage and functionality with this all-in-one metal wardrobe and dressing station , featuring spacious hanging areas, built-in drawers, a full-size mirror, and dedicated vanity space. Its durable, organized design is ideal for bedrooms, dormitories, staff housing, hostels, and institutional accommodations .",
+  "cats": [
+    "bedroom-furniture",
+    "housing-furniture"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/79c985497a6e43e8abb9016ebb564dce.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "90295ab8",
+  "order": 170,
+  "sectors": [
+    "Home & housing"
+  ],
+  "fill": [
+    true
+  ]
+}

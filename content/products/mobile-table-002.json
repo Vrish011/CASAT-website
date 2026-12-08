@@ -1,0 +1,24 @@
+{
+  "name": "mobile_table_002",
+  "desc": "A compact mobile side table featuring a durable wood-finish top and sturdy metal frame with smooth-rolling caster wheels. Its convenient C-shaped design allows easy positioning beside beds, chairs, sofas, or work areas .",
+  "cats": [
+    "tables"
+  ],
+  "mats": [
+    "Wood",
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/9d32b8b538354bce80c790454f2b0e8b.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "47243a68",
+  "order": 241,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

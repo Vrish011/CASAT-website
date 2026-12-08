@@ -1,0 +1,23 @@
+{
+  "name": "desk01",
+  "desc": "A practical single-drawer metal desk featuring a spacious work surface and convenient lockable storage for everyday office essentials. Its durable steel construction and simple, functional design make it ideal for offices, schools, institutions, and commercial workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/43ed9121e6d1476885139aee630a095f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "f8d72dd4",
+  "order": 197,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "cabinet013",
+  "desc": "Durable steel filing and storage cabinet featuring a spacious open shelf for easy-access items and a secure lockable filing drawer for important documents. Its compact, heavy-duty design makes it an ideal storage solution for offices, schools, businesses, and professional workspaces.",
+  "cats": [
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6f68d0e4d39548f7a69b3da085e2be08.webp",
+    "/img/2892f9cbc1004ddeac246fb3c92c10e3.webp",
+    "/img/5d051a1472b34e6cb16fd82c03a5fc25.webp",
+    "/img/15c9b6e89ccb400e8d700583d2f179a0.webp",
+    "/img/7a1590dba4b14a6a9412d758c9055eaa.webp",
+    "/img/27ef5cc7594f420d955b872891abb715.webp"
+  ],
+  "opts": [
+    {
+      "name": "Draw count",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  ],
+  "stock": true,
+  "id": "ff58a292",
+  "order": 76,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

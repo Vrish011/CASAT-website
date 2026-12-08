@@ -1,0 +1,23 @@
+{
+  "name": "shelf10mag",
+  "desc": "This metal magazine display shelf features angled shelving for clear, organized presentation and easy access to magazines, brochures, and publications. Its durable construction and professional design make it ideal for libraries, offices, schools, waiting areas, and commercial spaces .",
+  "cats": [
+    "shelves"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/e004a3e2667d48feb8d63eb5e6e5ef1c.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a8fe8449",
+  "order": 59,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

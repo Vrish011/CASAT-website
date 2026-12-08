@@ -1,0 +1,24 @@
+{
+  "name": "Ldesk_02",
+  "desc": "A versatile L-shaped metal office desk offering a spacious corner work surface with integrated drawer storage for convenient organization. Its durable steel construction and practical design make it ideal for offices, schools, administrative areas, and professional workspaces .Dimensions : 60x30 Single Pedestal Desk with 36x18 or 42x22 Plain Return",
+  "cats": [
+    "desks",
+    "workstation"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/56172ab1bade4670be4fde1ab5ab3f5f.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "a22630b1",
+  "order": 191,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

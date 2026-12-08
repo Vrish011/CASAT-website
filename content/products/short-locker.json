@@ -1,0 +1,23 @@
+{
+  "name": "short locker",
+  "desc": "This durable single-door steel locker provides secure, organized storage for workwear, uniforms, safety equipment, and personal belongings. Featuring a spacious interior with an upper shelf and hanging area, it’s ideal for industrial workplaces, workshops, schools, changing rooms, and staff facilities .",
+  "cats": [
+    "lockers"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/6a120678564d42eaa5d28f2dc136d15e.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "b812c317",
+  "order": 81,
+  "sectors": [
+    "Storage"
+  ],
+  "fill": [
+    false
+  ]
+}

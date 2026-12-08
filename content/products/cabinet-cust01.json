@@ -1,0 +1,25 @@
+{
+  "name": "cabinet-cust01",
+  "desc": "Heavy-duty steel filing cabinet designed for secure, organized storage of documents, files, and office records. Featuring multiple spacious filing compartments, lockable storage, and durable metal construction , it’s ideal for offices, schools, government facilities, and commercial workspaces.",
+  "cats": [
+    "custom",
+    "filing-cabinets"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/3e58042418f346e8b42b618d1ba78d98.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "518a54c9",
+  "order": 62,
+  "sectors": [
+    "Storage",
+    "Custom & other"
+  ],
+  "fill": [
+    false
+  ]
+}

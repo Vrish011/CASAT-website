@@ -1,0 +1,24 @@
+{
+  "name": "beam chair",
+  "desc": "Durable multi-seat waiting bench designed to provide comfortable, organized seating in high-traffic environments. Its sturdy construction and space-efficient connected design make it ideal for reception areas, hospitals, clinics, offices, schools, airports, and other public waiting spaces .",
+  "cats": [
+    "chairs",
+    "seating"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/7176a193ca954a15837ea959f170d911.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "9355dc14",
+  "order": 126,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}

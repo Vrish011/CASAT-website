@@ -1,0 +1,23 @@
+{
+  "name": "SP4824 with Pencil Drawer",
+  "desc": "A durable metal office desk featuring a spacious work surface, convenient stationery drawer, and integrated three-drawer pedestal for organized storage. Its sturdy construction and practical design make it ideal for offices, schools, and professional workspaces .",
+  "cats": [
+    "desks"
+  ],
+  "mats": [
+    "Metal / steel"
+  ],
+  "img": [
+    "/img/7b4aac2db1ad4b6a8373b6b4e131e4ce.webp"
+  ],
+  "opts": [],
+  "stock": true,
+  "id": "4823dae1",
+  "order": 203,
+  "sectors": [
+    "Office"
+  ],
+  "fill": [
+    false
+  ]
+}
