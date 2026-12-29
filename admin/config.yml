@@ -24,7 +24,44 @@ collections:
     slug: "{{slug}}"
     identifier_field: name
     summary: "{{name}}"
-    sortable_fields: [name]
+    sortable_fields: [name, cats]
+    # "Group by" and "Filter by" menus above the product list
+    view_groups:
+      - { label: "Category", field: cats, pattern: '[a-z][a-z-]{3,}' }
+    view_filters:
+      - { label: "All Office", field: cats, pattern: '"(desks|workstation|computer-tables|conference-tables|chairs|seating|tables)"' }
+      - { label: "All Storage", field: cats, pattern: '"(filing-cabinets|cupboards|lockers|shelves|wardrobe)"' }
+      - { label: "All Restaurant & bar", field: cats, pattern: '"(restaurant-furniture|bar-sets|stools|restaurantbar-seating|restaurantbar-tables|bistro-series)"' }
+      - { label: "All School", field: cats, pattern: '"(school-furniture)"' }
+      - { label: "All Healthcare", field: cats, pattern: '"(health-furniture)"' }
+      - { label: "All Home & housing", field: cats, pattern: '"(bedroom-furniture|housing-furniture|residential-solutions)"' }
+      - { label: "All Custom & other", field: cats, pattern: '"(custom|miscellaneous-items)"' }
+      - { label: "Desks", field: cats, pattern: '"desks"' }
+      - { label: "Workstations", field: cats, pattern: '"workstation"' }
+      - { label: "Computer tables", field: cats, pattern: '"computer-tables"' }
+      - { label: "Conference tables", field: cats, pattern: '"conference-tables"' }
+      - { label: "Chairs", field: cats, pattern: '"chairs"' }
+      - { label: "Seating", field: cats, pattern: '"seating"' }
+      - { label: "Tables", field: cats, pattern: '"tables"' }
+      - { label: "Filing cabinets", field: cats, pattern: '"filing-cabinets"' }
+      - { label: "Cupboards", field: cats, pattern: '"cupboards"' }
+      - { label: "Lockers", field: cats, pattern: '"lockers"' }
+      - { label: "Shelving", field: cats, pattern: '"shelves"' }
+      - { label: "Wardrobes", field: cats, pattern: '"wardrobe"' }
+      - { label: "Restaurant furniture", field: cats, pattern: '"restaurant-furniture"' }
+      - { label: "Bar sets", field: cats, pattern: '"bar-sets"' }
+      - { label: "Stools", field: cats, pattern: '"stools"' }
+      - { label: "Bar & restaurant seating", field: cats, pattern: '"restaurantbar-seating"' }
+      - { label: "Bar & restaurant tables", field: cats, pattern: '"restaurantbar-tables"' }
+      - { label: "Bistro series", field: cats, pattern: '"bistro-series"' }
+      - { label: "School furniture", field: cats, pattern: '"school-furniture"' }
+      - { label: "Healthcare furniture", field: cats, pattern: '"health-furniture"' }
+      - { label: "Bedroom", field: cats, pattern: '"bedroom-furniture"' }
+      - { label: "Housing", field: cats, pattern: '"housing-furniture"' }
+      - { label: "Residential solutions", field: cats, pattern: '"residential-solutions"' }
+      - { label: "Custom builds", field: cats, pattern: '"custom"' }
+      - { label: "Miscellaneous", field: cats, pattern: '"miscellaneous-items"' }
+      - { label: "Out of stock", field: stock, pattern: "^false$" }
     fields:
       - { label: "Product name", name: name, widget: string, hint: "Name or code shown on the website, e.g. Barset007" }
       - { label: "Description", name: desc, widget: text, hint: "One to three sentences for customers" }

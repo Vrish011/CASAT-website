@@ -630,13 +630,15 @@ function match(it,skip){
  if(skip!=='opts'&&st.opts&&!it.opts.length)return false;
  if(skip!=='stock'&&st.stock&&!it.stock)return false;
  return true}
+// a whole section is selected (its sub-categories are then shown unticked, so one click narrows to just that one)
+const whole=s=>S[s].length>1&&S[s].every(c=>st.cats.has(c));
 function renderFilters(){
  const base=I.filter(it=>match(it,'cat'));
  let h='';
  for(const s of Object.keys(S)){
   const n=base.filter(it=>it.sectors.includes(s)).length,all=S[s].every(c=>st.cats.has(c)),some=S[s].some(c=>st.cats.has(c)),open=st.open.has(s)||some;
   h+=`<div class="sector-row"><label class="opt ${n?'':'dim'}"><input type="checkbox" data-sec="${esc(s)}" ${all?'checked':''}>${esc(s)}<button type="button" class="tog" data-toggle="${esc(s)}" aria-expanded="${open}" aria-label="${open?'Hide':'Show'} ${esc(s)} categories">${open?'−':'+'}</button><span class="n">${n}</span></label>`;
-  if(open)h+='<div class="subs">'+S[s].map(c=>{const k=base.filter(it=>it.cats.includes(c)).length;return `<label class="opt ${k?'':'dim'}"><input type="checkbox" data-cat="${c}" ${st.cats.has(c)?'checked':''}>${esc(L[c])}<span class="n">${k}</span></label>`}).join('')+'</div>';
+  if(open)h+='<div class="subs">'+S[s].map(c=>{const k=base.filter(it=>it.cats.includes(c)).length;return `<label class="opt ${k?'':'dim'}"><input type="checkbox" data-cat="${c}" ${st.cats.has(c)&&!whole(s)?'checked':''}>${esc(L[c])}<span class="n">${k}</span></label>`}).join('')+'</div>';
   h+='</div>'}
  $('fCat').innerHTML=h;
  const mb=I.filter(it=>match(it,'mat'));
@@ -645,7 +647,8 @@ function renderFilters(){
  $('nStock').textContent=I.filter(it=>match(it,'stock')&&it.stock).length;
  $('fOpts').checked=st.opts;$('fStock').checked=st.stock}
 function renderChips(){
- const c=[...st.cats].map(x=>['cat',x,L[x]]).concat([...st.mats].map(x=>['mat',x,x]));
+ const ws=Object.keys(S).filter(whole);
+ const c=ws.map(s=>['sec',s,s]).concat([...st.cats].filter(x=>!ws.some(s=>S[s].includes(x))).map(x=>['cat',x,L[x]])).concat([...st.mats].map(x=>['mat',x,x]));
  if(st.opts)c.push(['opts','','Configurable']);if(st.stock)c.push(['stock','','In stock']);if(st.q)c.push(['q','','"'+st.q+'"']);
  $('chips').innerHTML=c.map(([t,v,l])=>`<button class="chip" data-t="${t}" data-v="${esc(v)}" aria-label="Remove filter ${esc(l)}">${esc(l)} ×</button>`).join('')+(c.length?'<button class="clear" data-clear>Clear all</button>':'')}
 function renderShop(){
@@ -664,7 +667,7 @@ function openItem(i){
  const main=it.img.length?`<img src="${IMG(it.img[0])}" alt="${esc(it.name)}">`:'<span class="noimg" style="font:600 14px var(--display);color:var(--grey-400)">Image coming soon</span>';
  const multi=it.img.length>1;
  $('dbody').innerHTML=`<div class="dwrap"><div class="dgal"><div class="dmain${it.fill&&it.fill[0]?' fill':''}" id="dframe"><div id="dmain" style="display:contents">${main}</div>${multi?`<button class="dnav prev" data-step="-1" aria-label="Previous photo">‹</button><button class="dnav next" data-step="1" aria-label="Next photo">›</button><span class="dcount" id="dcount">1 / ${it.img.length}</span>`:''}</div>${multi?`<div class="thumbs">${it.img.map((m,k)=>`<button data-thumb="${k}" aria-pressed="${k===0}" aria-label="Photo ${k+1}"><img src="${IMG(m)}" alt=""></button>`).join('')}</div>`:''}</div>
- <div class="dinfo"><span class="eyebrow">${esc(it.cats.map(c=>L[c]).join(' · '))}</span><h2>${esc(it.name.trim())}</h2>${it.desc?`<p>${esc(it.desc)}</p>`:''}
+ <div class="dinfo"><span class="eyebrow">${esc(it.cats.map(c=>L[c]).join(' · '))}</span><h2>${esc(it.name.trim())}</h2>${it.desc?`<p style="white-space:pre-line">${esc(it.desc.trim())}</p>`:''}
  ${it.opts.map(o=>`<div><b style="display:block;font:700 12px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--grey-600);margin-bottom:6px">${esc(o.name)}</b><div class="tags">${o.choices.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div>`).join('')}
  <p style="font-size:15px">${it.stock?'In stock':'Currently out of stock'} · Price on request</p>
  <div style="margin-top:auto;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#quote" data-quote="${i}">Request a quote</a></div></div></div>`;
@@ -742,7 +745,7 @@ document.addEventListener('click',e=>{
  const op=t.closest('[data-open]');if(op){openItem(+op.dataset.open);return}
  const th=t.closest('[data-thumb]');if(th){showPhoto(+th.dataset.thumb);return}
  const sp=t.closest('[data-step]');if(sp){showPhoto(st.dPhoto+ +sp.dataset.step);return}
- const ch=t.closest('.chip');if(ch){const {t:ty,v}=ch.dataset;if(ty==='cat')st.cats.delete(v);if(ty==='mat')st.mats.delete(v);if(ty==='opts')st.opts=false;if(ty==='stock')st.stock=false;if(ty==='q'){st.q='';$('q').value=''}st.shown=PAGE;renderShop();return}
+ const ch=t.closest('.chip');if(ch){const {t:ty,v}=ch.dataset;if(ty==='sec')S[v].forEach(x=>st.cats.delete(x));if(ty==='cat')st.cats.delete(v);if(ty==='mat')st.mats.delete(v);if(ty==='opts')st.opts=false;if(ty==='stock')st.stock=false;if(ty==='q'){st.q='';$('q').value=''}st.shown=PAGE;renderShop();return}
  if(t.closest('[data-clear]')){st.cats.clear();st.mats.clear();st.opts=st.stock=false;st.q='';$('q').value='';st.shown=PAGE;renderShop();return}
  const cp=t.closest('[data-copy]');if(cp){const txt=cp.dataset.copy;const done=()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy',1500)};try{navigator.clipboard.writeText(txt).then(done,()=>{const r=document.createRange();r.selectNodeContents(cp.previousElementSibling);getSelection().removeAllRanges();getSelection().addRange(r)})}catch(_){}return}
  if(t.id==='newContact'){$('contactForm').reset();$('contactForm').hidden=false;$('contactDone').hidden=true;return}
@@ -755,6 +758,7 @@ document.addEventListener('change',e=>{
  if(!t.closest('#filters')&&t.id!=='sort')return;
  st.shown=PAGE;
  if(t.dataset.sec)S[t.dataset.sec].forEach(c=>t.checked?st.cats.add(c):st.cats.delete(c));
+ else if(t.dataset.cat&&Object.keys(S).some(s=>whole(s)&&S[s].includes(t.dataset.cat))){const s=Object.keys(S).find(s=>S[s].includes(t.dataset.cat));S[s].forEach(c=>st.cats.delete(c));st.cats.add(t.dataset.cat)}
  else if(t.dataset.cat)t.checked?st.cats.add(t.dataset.cat):st.cats.delete(t.dataset.cat);
  else if(t.dataset.mat)t.checked?st.mats.add(t.dataset.mat):st.mats.delete(t.dataset.mat);
  else if(t.id==='fOpts')st.opts=t.checked;else if(t.id==='fStock')st.stock=t.checked;else if(t.id==='sort')st.sort=t.value;
