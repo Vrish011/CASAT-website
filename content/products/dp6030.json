@@ -13,16 +13,7 @@
     "/img/2810f328e238434693b7ec21b375b08c.webp",
     "/img/dcce6b17b098492285c240d10b880a44.webp"
   ],
-  "opts": [
-    {
-      "name": "Desk Dimensions",
-      "choices": [
-        "60x30",
-        "60x30 customized",
-        "66x30 with keyboard tray"
-      ]
-    }
-  ],
+  "opts": [],
   "stock": true,
   "id": "033d08ea",
   "order": 184,

@@ -13,17 +13,7 @@
     "/img/3f3ba65f59c040e39c02ff6b2a818786.webp",
     "/img/9a93ff5d09894a639796b839b2fc58c3.webp"
   ],
-  "opts": [
-    {
-      "name": "Desk Dimensions",
-      "choices": [
-        "42x24",
-        "42x24 with 16H Partitioned Top",
-        "60x30",
-        "72x36"
-      ]
-    }
-  ],
+  "opts": [],
   "stock": true,
   "id": "ec8ed344",
   "order": 185,
