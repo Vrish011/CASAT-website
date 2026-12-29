@@ -33,6 +33,7 @@ for (const file of fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort()) 
   items.push({
     id: p.id || file.replace(/\.json$/, ''),
     name: String(p.name),
+    ...(p.code != null && String(p.code).trim() ? { code: String(p.code).trim() } : {}),
     desc: String(p.desc || ''),
     ...(p.specs && String(p.specs).trim() ? { specs: String(p.specs).trim() } : {}),
     cats,

@@ -23,7 +23,7 @@ collections:
     delete: true
     slug: "{{slug}}"
     identifier_field: name
-    summary: "{{name}}"
+    summary: "{{name}}  {{code}}"
     sortable_fields: [name, cats]
     # "Group by" and "Filter by" menus above the product list
     view_groups:
@@ -63,7 +63,8 @@ collections:
       - { label: "Miscellaneous", field: cats, pattern: '"miscellaneous-items"' }
       - { label: "Out of stock", field: stock, pattern: "^false$" }
     fields:
-      - { label: "Product name", name: name, widget: string, hint: "Name or code shown on the website, e.g. Barset007" }
+      - { label: "Product name", name: name, widget: string, hint: "The name customers see, e.g. Double Pedestal Desk" }
+      - { label: "Product code", name: code, widget: string, required: false, hint: "Optional. The code staff and wholesale buyers use, e.g. DP6030. Shown under the product name." }
       - { label: "Description", name: desc, widget: text, hint: "One to three sentences for customers" }
       - { label: "Product specifications", name: specs, widget: text, required: false, hint: "Optional. Put each point on its own line, e.g. Lockable drawers. They show as a bullet list below the description." }
       - label: "Categories"

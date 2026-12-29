@@ -610,21 +610,24 @@ function fillStatic(){
  $('shQuick').innerHTML=secs.map(s=>`<a href="#shop" data-sector="${esc(s)}">${esc(s)}</a>`).join('');
  $('footShop').innerHTML=secs.map(s=>`<li><a href="#shop" data-sector="${esc(s)}">${esc(s)}</a></li>`).join('');
  // quote select
- $('q_product').innerHTML='<option value="">Select a product</option><option value="general">General enquiry (no specific product)</option>'+secs.map(s=>`<optgroup label="${esc(s)}">${I.map((it,i)=>[it,i]).filter(([it])=>it.sectors[0]===s).sort((a,b)=>a[0].name.localeCompare(b[0].name,undefined,{numeric:true})).map(([it,i])=>`<option value="${i}">${esc(it.name.trim())}</option>`).join('')}</optgroup>`).join('');
+ $('q_product').innerHTML='<option value="">Select a product</option><option value="general">General enquiry (no specific product)</option>'+secs.map(s=>`<optgroup label="${esc(s)}">${I.map((it,i)=>[it,i]).filter(([it])=>it.sectors[0]===s).sort((a,b)=>a[0].name.localeCompare(b[0].name,undefined,{numeric:true})).map(([it,i])=>`<option value="${i}">${esc(fullName(it))}</option>`).join('')}</optgroup>`).join('');
 }
 
 /* ---------- cards ---------- */
+// product code, shown under the name (left out when it is blank or the same as the name)
+const codeOf=it=>{const c=(it.code||'').trim();return c&&c.toLowerCase()!==it.name.trim().toLowerCase()?c:''};
+const fullName=it=>it.name.trim()+(codeOf(it)?' ('+codeOf(it)+')':'');
 function card(it){
  const i=I.indexOf(it);
  const pic=it.img.length?`<img loading="lazy" src="${IMG(it.img[0])}" alt="${esc(it.name)}">`:'<span class="noimg">Image coming soon</span>';
  const v=variants(it);
  return `<article class="pcard"><button class="ph${it.fill&&it.fill[0]?' fill':''}" data-open="${i}" aria-label="View ${esc(it.name)}">${pic}${it.stock?'':'<span class="badge">Out of stock</span>'}${it.img.length>1?`<span class="pcount">${it.img.length} photos</span>`:''}</button>
- <div class="meta"><span class="cat">${esc(L[it.cats[0]])}</span><h3 data-open="${i}" role="button" tabindex="0">${esc(it.name.trim())}</h3>${it.opts.length?`<span class="opts">${v} configurations</span>`:''}
+ <div class="meta"><span class="cat">${esc(L[it.cats[0]])}</span><h3 data-open="${i}" role="button" tabindex="0">${esc(it.name.trim())}</h3>${codeOf(it)?`<span style="font:600 13px var(--display);letter-spacing:.04em;color:var(--grey-600)">Code: ${esc(codeOf(it))}</span>`:''}${it.opts.length?`<span class="opts">${v} configurations</span>`:''}
  <a class="quote" href="#quote" data-quote="${i}">Request a quote</a></div></article>`}
 
 /* ---------- shop ---------- */
 function match(it,skip){
- if(st.q){const t=(it.name+' '+it.desc+' '+(it.specs||'')+' '+it.cats.map(c=>L[c]).join(' ')).toLowerCase();if(!st.q.split(/\s+/).every(w=>t.includes(w)))return false}
+ if(st.q){const t=(it.name+' '+(it.code||'')+' '+it.desc+' '+(it.specs||'')+' '+it.cats.map(c=>L[c]).join(' ')).toLowerCase();if(!st.q.split(/\s+/).every(w=>t.includes(w)))return false}
  if(skip!=='cat'&&st.cats.size&&!it.cats.some(c=>st.cats.has(c)))return false;
  if(skip!=='mat'&&st.mats.size&&!it.mats.some(m=>st.mats.has(m)))return false;
  if(skip!=='opts'&&st.opts&&!it.opts.length)return false;
@@ -669,7 +672,7 @@ function openItem(i){
  const main=it.img.length?`<img src="${IMG(it.img[0])}" alt="${esc(it.name)}">`:'<span class="noimg" style="font:600 14px var(--display);color:var(--grey-400)">Image coming soon</span>';
  const multi=it.img.length>1;
  $('dbody').innerHTML=`<div class="dwrap"><div class="dgal"><div class="dmain${it.fill&&it.fill[0]?' fill':''}" id="dframe"><div id="dmain" style="display:contents">${main}</div>${multi?`<button class="dnav prev" data-step="-1" aria-label="Previous photo">‹</button><button class="dnav next" data-step="1" aria-label="Next photo">›</button><span class="dcount" id="dcount">1 / ${it.img.length}</span>`:''}</div>${multi?`<div class="thumbs">${it.img.map((m,k)=>`<button data-thumb="${k}" aria-pressed="${k===0}" aria-label="Photo ${k+1}"><img src="${IMG(m)}" alt=""></button>`).join('')}</div>`:''}</div>
- <div class="dinfo"><span class="eyebrow">${esc(it.cats.map(c=>L[c]).join(' · '))}</span><h2>${esc(it.name.trim())}</h2>${it.desc?`<p style="white-space:pre-line">${esc(it.desc.trim())}</p>`:''}
+ <div class="dinfo"><span class="eyebrow">${esc(it.cats.map(c=>L[c]).join(' · '))}</span><div><h2>${esc(it.name.trim())}</h2>${codeOf(it)?`<p style="margin-top:6px;font:600 13px var(--display);letter-spacing:.04em;color:var(--grey-600)">Code: ${esc(codeOf(it))}</p>`:''}</div>${it.desc?`<p style="white-space:pre-line">${esc(it.desc.trim())}</p>`:''}
  ${specs(it).length?`<div><b style="display:block;font:700 12px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--grey-600);margin-bottom:6px">Product specifications</b><ul style="margin:0;padding-left:20px;list-style:disc;color:var(--grey-600)">${specs(it).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
  ${it.opts.map(o=>`<div><b style="display:block;font:700 12px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--grey-600);margin-bottom:6px">${esc(o.name)}</b><div class="tags">${o.choices.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div>`).join('')}
  <p style="font-size:15px">${it.stock?'In stock':'Currently out of stock'} · Price on request</p>
@@ -683,7 +686,7 @@ function renderSelected(){
  const v=$('q_product').value;
  if(v===''||v==='general'){$('selected').innerHTML=`<h3>${v==='general'?'General enquiry':'No product selected'}</h3><p style="color:var(--grey-600)">${v==='general'?'Describe what you need in the custom information box and we\'ll recommend suitable products.':'Choose a product above, or browse the shop and select "Request a quote" under any item.'}</p><a class="link-arrow" href="#shop" data-go="shop">Browse the shop →</a>`;return}
  const it=I[+v];
- $('selected').innerHTML=`<div class="pic${it.fill&&it.fill[0]?' fill':''}">${it.img.length?`<img src="${IMG(it.img[0])}" alt="${esc(it.name)}">`:''}</div><div><span class="eyebrow">${esc(L[it.cats[0]])}</span><h3 style="margin-top:8px">${esc(it.name.trim())}</h3></div>${it.opts.length?`<div class="opts">${it.opts.map(o=>`<div><b>${esc(o.name)}</b><div class="tags">${o.choices.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div>`).join('')}<p style="font-size:14px;color:var(--grey-600)">Tell us which options you want in the custom information box.</p></div>`:''}`}
+ $('selected').innerHTML=`<div class="pic${it.fill&&it.fill[0]?' fill':''}">${it.img.length?`<img src="${IMG(it.img[0])}" alt="${esc(it.name)}">`:''}</div><div><span class="eyebrow">${esc(L[it.cats[0]])}</span><h3 style="margin-top:8px">${esc(it.name.trim())}</h3>${codeOf(it)?`<p style="margin-top:4px;font:600 13px var(--display);letter-spacing:.04em;color:var(--grey-600)">Code: ${esc(codeOf(it))}</p>`:''}</div>${it.opts.length?`<div class="opts">${it.opts.map(o=>`<div><b>${esc(o.name)}</b><div class="tags">${o.choices.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div>`).join('')}<p style="font-size:14px;color:var(--grey-600)">Tell us which options you want in the custom information box.</p></div>`:''}`}
 function validate(form){
  let ok=true,first=null;
  form.querySelectorAll('[required]').forEach(el=>{
@@ -703,7 +706,7 @@ function failNote(form,subject,pairs){let n=form.querySelector('.send-err');if(!
  n.innerHTML='Sorry, your message could not be sent right now. Please try again, <a href="'+esc(mailto(subject,pairs))+'" style="color:inherit;font-weight:600">email it to us instead</a>, or call '+esc(CONFIG.phones[0])+'.'}
 $('quoteForm').addEventListener('submit',async e=>{
  e.preventDefault();const f=e.target;if(!validate(f))return;
- const v=$('q_product').value,prod=v==='general'?'General enquiry':I[+v].name.trim();
+ const v=$('q_product').value,prod=v==='general'?'General enquiry':fullName(I[+v]);
  const pairs=[['Product',prod],['Name',$('q_name').value.trim()],['Email',$('q_email').value.trim()],['Quantity',$('q_qty').value],['Type of project',$('q_type').value],['Custom information',$('q_custom').value.trim()]];
  busy(f,true);
  try{await send(f,{product:prod,name:pairs[1][1],email:pairs[2][1],quantity:pairs[3][1],project_type:pairs[4][1],custom_information:pairs[5][1]})}
