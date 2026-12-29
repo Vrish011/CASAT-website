@@ -65,6 +65,7 @@ collections:
     fields:
       - { label: "Product name", name: name, widget: string, hint: "Name or code shown on the website, e.g. Barset007" }
       - { label: "Description", name: desc, widget: text, hint: "One to three sentences for customers" }
+      - { label: "Product specifications", name: specs, widget: text, required: false, hint: "Optional. Put each point on its own line, e.g. Lockable drawers. They show as a bullet list below the description." }
       - label: "Categories"
         name: cats
         widget: select

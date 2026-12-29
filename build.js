@@ -34,6 +34,7 @@ for (const file of fs.readdirSync(DIR).filter(f => f.endsWith('.json')).sort()) 
     id: p.id || file.replace(/\.json$/, ''),
     name: String(p.name),
     desc: String(p.desc || ''),
+    ...(p.specs && String(p.specs).trim() ? { specs: String(p.specs).trim() } : {}),
     cats,
     sectors: sameSet ? stored : derived,
     mats: arr(p.mats),
